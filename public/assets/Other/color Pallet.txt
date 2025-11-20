@@ -1,4 +1,0 @@
-color Pallet
-green:#1D260B
-Baby Blue:#087564
-Green 2:#1D260B
