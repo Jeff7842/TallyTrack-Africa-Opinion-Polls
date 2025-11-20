@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack logo 2.png" />   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
+    <link rel="stylesheet" href="assets/css/functionality.css"/>
+    <title>Tallytrack Africa | Functionality</title>
+</head>
+<body>
+   
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                <img class="logo-sidebar" src="img/Tallytrack logo 2.png" rel="Logo">
+                <span class="logo-text-sidebar" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+            </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active" data-page="dashboard">
+                        <a href="#dashboard">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span class="nav-text">Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="voting">
+                        <a href="#voting">
+                            <i class="fas fa-vote-yea"></i>
+                            <span class="nav-text">Voting</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="news">
+                        <a href="#news">
+                            <i class="fas fa-newspaper"></i>
+                            <span class="nav-text">News & Polls</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="history">
+                        <a href="#history">
+                            <i class="fas fa-history"></i>
+                            <span class="nav-text">Voting History</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="reports">
+                        <a href="#reports">
+                            <i class="fas fa-file-alt"></i>
+                            <span class="nav-text">Reports</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="create">
+                        <a href="#create">
+                            <i class="fas fa-plus-circle"></i>
+                            <span class="nav-text">Create Poll</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-page="settings">
+                        <a href="#settings">
+                            <i class="fas fa-cog"></i>
+                            <span class="nav-text">Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="help-center">
+                    <i class="fas fa-question-circle"></i>
+                    <span class="nav-text">Help Center</span>
+                </div>
+                <div class="logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="nav-text">Logout</span>
+                </div>
+            </div>
+        </aside>
+       
+        <div class="main-section">
+          <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                        <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                        <span class="logo-text" id="logo1" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                    </div>
+                    <nav class="main-nav">
+                        <a href="index.html#home" class="nav-link">Home</a>
+                        <a href="services.html" class="nav-link">Services</a>
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="contact.html" class="nav-link">Contact Us</a>
+            
+                    </nav>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="img/vector/Vector 2.png" alt="User Avatar">
+                    </div>
+                    <span class="username">John Doe</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+        <!-- Main Content Area -->
+        <main class="content" id="content">
+            <!-- Dashboard Section -->
+            <section class="page-section active dashboard-container" id="dashboard-section">
+                <div class="section-header">
+                    <h2 class="section-title">Dashboard Overview</h2>
+                    <div class="date-filter">
+                        <select id="time-period">
+                            <option>Last 7 days</option>
+                            <option>Last 30 days</option>
+                            <option>Last 90 days</option>
+                            <option>This year</option>
+                            <option selected>All time</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-poll total"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-title">Total Polls</h3>
+                            <p class="stat-value">1,245</p>
+                            <p class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 12% from last period
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users voters"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-title">Active Voters</h3>
+                            <p class="stat-value">28,543</p>
+                            <p class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 8% from last period
+                            </p>
+                        </div>
+                    </div>
+                    
+                     
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fa fa-user member"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-title">Active Members</h3>
+                            <p class="stat-value">543</p>
+                            <p class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 8% from last period
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle your"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-title">Your Votes</h3>
+                            <p class="stat-value">47</p>
+                            <p class="stat-change neutral">
+                                <i class="fas fa-minus"></i> No change
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line rate"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-title">Participation Rate</h3>
+                            <p class="stat-value">78%</p>
+                            <p class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 5% from last period
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="charts-container">
+                    <div class="main-chart">
+                        <h3 class="chart-title">Voting Trends</h3>
+                        <div class="chart-wrapper">
+                            <canvas id="trendChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="side-charts">
+                        <div class="small-chart">
+                            <h3 class="chart-title">Poll Categories</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="categoryChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="small-chart">
+                            <h3 class="chart-title">Vote Distribution</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="distributionChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trending-polls">
+                    <div class="section-subheader">
+                        <h3>Trending Polls</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    
+                    <div class="polls-grid">
+                        <div class="poll-card trending">
+                            <div class="poll-header theme-governance">
+                                <h4 class="poll-title">Term Limits for Legislators</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-time"><i class="fas fa-clock"></i> Ends in 2 days</span>
+                                    <span class="poll-votes"><i class="fas fa-users"></i> 12,543 votes</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should we implement term limits for national legislators to encourage new leadership?</p>
+                                <div class="poll-progress">
+                                    <div class="progress-bar card2">
+                                        <div class="progress-fill" style="width: 58%"></div>
+                                    </div>
+                                    <div class="progress-labels">
+                                        <span>Yes: 58%</span>
+                                        <span>No: 32%</span>
+                                        <span>Other: 10%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-primary btn-sm">Vote Now</button>
+                                <button class="btn btn-outline btn-sm">View Details</button>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-card trending">
+                            <div class="poll-header theme-constitution">
+                                <h4 class="poll-title">Environmental Rights Amendment</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-time"><i class="fas fa-clock"></i> Ends in 5 days</span>
+                                    <span class="poll-votes"><i class="fas fa-users"></i> 8,921 votes</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should the constitution explicitly guarantee environmental rights?</p>
+                                <div class="poll-progress">
+                                    <div class="progress-bar card4">
+                                        <div class="progress-fill" style="width: 67%"></div>
+                                    </div>
+                                    <div class="progress-labels">
+                                        <span>Yes: 67%</span>
+                                        <span>No: 22%</span>
+                                        <span>Unsure: 11%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-primary btn-sm">Vote Now</button>
+                                <button class="btn btn-outline btn-sm">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+     <!-- Voting Section -->
+     <section class="page-section" id="voting-section">
+        <div class="section-header">
+            <h2 class="section-title">Active Polls</h2>
+            <div class="filter-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search polls...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="national">National Identity</option>
+                    <option value="governance">Governance</option>
+                    <option value="economy">Economy</option>
+                    <option value="development">Development</option>
+                    <option value="freedom">Freedom</option>
+                    <option value="constitution">Constitution</option>
+                    <option value="justice">Justice</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="polls-container">
+            <div class="polls-tabs">
+                <button class="tab-btn active" data-tab="all">All Polls</button>
+                <button class="tab-btn" data-tab="trending">Trending</button>
+                <button class="tab-btn" data-tab="ending">Ending Soon</button>
+                <button class="tab-btn" data-tab="featured">Featured</button>
+                <button class="tab-btn" data-tab="yours">Your Polls</button>
+            </div>
+
+            <div class="polls-grid">
+                <!-- Poll Card 1 -->
+                <div class="poll-card card1">
+                    <div class="poll-header theme-national">
+                        <div class="poll-category">National Identity</div>
+                        <h4 class="poll-title">National Anthem Modernization</h4>
+                        <div class="poll-meta">
+                            <span class="poll-time"><i class="fas fa-clock"></i> Ends in 3 days</span>
+                            <span class="poll-votes"><i class="fas fa-users"></i> 1,245 votes</span>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should we modernize our national anthem to reflect contemporary values while preserving its essence?</p>
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, with modifications</span>
+                                    <span class="option-percentage">42%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 42%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, keep traditional</span>
+                                    <span class="option-percentage">35%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 35%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Complete rewrite</span>
+                                    <span class="option-percentage">23%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 23%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-footer">
+                        <button class="btn btn-primary btn-sm" onclick="navigateToPoll(1)">Vote Now</button>
+                        <button class="btn btn-outline btn-sm">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Poll Card 2 -->
+                <div class="poll-card card2">
+                    <div class="poll-header theme-governance">
+                        <div class="poll-category">Governance</div>
+                        <h4 class="poll-title">Term Limits for Legislators</h4>
+                        <div class="poll-meta">
+                            <span class="poll-time"><i class="fas fa-clock"></i> Ends in 1 week</span>
+                            <span class="poll-votes"><i class="fas fa-users"></i> 2,187 votes</span>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should we implement term limits for national legislators to encourage new leadership?</p>
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, 2 terms max</span>
+                                    <span class="option-percentage">58%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 58%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, voters decide</span>
+                                    <span class="option-percentage">32%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 32%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Other solution</span>
+                                    <span class="option-percentage">10%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 10%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-footer">
+                        <button class="btn btn-primary btn-sm" onclick="navigateToPoll(2)">Vote Now</button>
+                        <button class="btn btn-outline btn-sm">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Poll Card 3 -->
+                 
+                <div class="poll-card card3">
+                    <div class="poll-header theme-economy">
+                        <div class="poll-category">Economy</div>
+                        <h4 class="poll-title">Universal Basic Income</h4>
+                        <div class="poll-meta">
+                            <span class="poll-time"><i class="fas fa-clock"></i> Ends in 5 days</span>
+                            <span class="poll-votes"><i class="fas fa-users"></i> 3,012 votes</span>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should our nation implement a universal basic income program to address economic inequality?</p>
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, immediately</span>
+                                    <span class="option-percentage">38%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Pilot program first</span>
+                                    <span class="option-percentage">45%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 45%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, not feasible</span>
+                                    <span class="option-percentage">17%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 17%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-footer">
+                        <button class="btn btn-primary btn-sm">Vote Now</button>
+                        <button class="btn btn-outline btn-sm">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Poll Card 4 -->
+                <div class="poll-card card4">
+                    <div class="poll-header theme-constitution">
+                        <div class="poll-category">Constitution</div>
+                        <h4 class="poll-title">Digital Privacy Rights</h4>
+                        <div class="poll-meta">
+                            <span class="poll-time"><i class="fas fa-clock"></i> Ends in 2 days</span>
+                            <span class="poll-votes"><i class="fas fa-users"></i> 4,567 votes</span>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should the constitution be amended to include explicit digital privacy rights?</p>
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, absolutely</span>
+                                    <span class="option-percentage">67%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 67%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, current laws suffice</span>
+                                    <span class="option-percentage">22%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 22%"></div>
+                                </div>
+                            </div>
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Unsure</span>
+                                    <span class="option-percentage">11%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 11%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-footer">
+                        <button class="btn btn-primary btn-sm">Vote Now</button>
+                        <button class="btn btn-outline btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn disabled"><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">8</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+            <!-- News & Polls Section -->
+            <section class="page-section" id="news-section">
+                <div class="section-header">
+                    <h2 class="section-title">News & Polls</h2>
+                    <div class="news-tabs">
+                        <button class="tab-btn active" data-tab="all-news">All News</button>
+                        <button class="tab-btn" data-tab="politics">Politics</button>
+                        <button class="tab-btn" data-tab="economy">Economy</button>
+                        <button class="tab-btn" data-tab="social">Social Issues</button>
+                        <button class="tab-btn" data-tab="technology">Technology</button>
+                        <button class="tab-btn" data-tab="family">Family Matters</button>
+                    </div>
+                </div>
+
+                <div class="news-container">
+                    <div class="featured-article">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                 alt="Digital democracy">
+                            <div class="article-tag">
+                                <span class="tag technology">Technology</span>
+                            </div>
+                        </div>
+                        <div class="article-content">
+                            <h3 class="article-title">How Digital Platforms Are Revolutionizing Civic Engagement</h3>
+                            <p class="article-excerpt">
+                                Exploring the transformative potential of technology in bridging the gap between citizens and policymakers. 
+                                New platforms like Tallytrack Africa are enabling real-time feedback on important issues.
+                            </p>
+                            <div class="article-meta">
+                                <span class="article-date">January 15, 2025</span>
+                                <span class="article-author">By Jane Smith</span>
+                                <span class="article-comments">24 comments</span>
+                            </div>
+                            <div class="article-poll">
+                                <p class="poll-question">Do you believe digital platforms increase meaningful civic engagement?</p>
+                                <div class="poll-options">
+                                    <button class="poll-option-btn">Yes, significantly</button>
+                                    <button class="poll-option-btn">Somewhat</button>
+                                    <button class="poll-option-btn">No, not really</button>
+                                    <button class="poll-option-btn">Unsure</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="articles-grid">
+                        <!-- Article 1 -->
+                        <div class="article-card">
+                            <div class="article-image">
+                                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                     alt="Youth voting">
+                                <div class="article-tag">
+                                    <span class="tag youth">Youth</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">Engaging the Next Generation in Democratic Processes</h3>
+                                <p class="article-excerpt">
+                                    Innovative approaches to increasing political participation among 18-30 year olds in the digital age.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="article-date">May 28, 2025</span>
+                                    <span class="article-comments">15 comments</span>
+                                </div>
+                                <div class="article-poll">
+                                    <p class="poll-question">Should civic education be mandatory in schools?</p>
+                                    <div class="poll-options">
+                                        <button class="poll-option-btn">Yes</button>
+                                        <button class="poll-option-btn">No</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 2 -->
+                        <div class="article-card">
+                            <div class="article-image">
+                                <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                                     alt="Data security">
+                                <div class="article-tag">
+                                    <span class="tag security">Security</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">Ensuring Security in Digital Voting Systems</h3>
+                                <p class="article-excerpt">
+                                    A deep dive into the cryptographic techniques that protect voter anonymity and prevent tampering.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="article-date">April 10, 2025</span>
+                                    <span class="article-comments">32 comments</span>
+                                </div>
+                                <div class="article-poll">
+                                    <p class="poll-question">Do you trust digital voting systems?</p>
+                                    <div class="poll-options">
+                                        <button class="poll-option-btn">Completely</button>
+                                        <button class="poll-option-btn">Somewhat</button>
+                                        <button class="poll-option-btn">Not at all</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 3 -->
+                        <div class="article-card">
+                            <div class="article-image">
+                                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" 
+                                     alt="Team meeting">
+                                <div class="article-tag">
+                                    <span class="tag politics">Politics</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">New Bill Proposes Term Limits for All Elected Officials</h3>
+                                <p class="article-excerpt">
+                                    The proposed legislation would limit all elected positions to two terms, sparking debate about experience vs. fresh perspectives.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="article-date">June 5, 2025</span>
+                                    <span class="article-comments">47 comments</span>
+                                </div>
+                                <div class="article-poll">
+                                    <p class="poll-question">Do you support term limits for all elected officials?</p>
+                                    <div class="poll-options">
+                                        <button class="poll-option-btn">Yes</button>
+                                        <button class="poll-option-btn">No</button>
+                                        <button class="poll-option-btn">Unsure</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 4 -->
+                        <div class="article-card">
+                            <div class="article-image">
+                                <img src="https://images.unsplash.com/photo-1581092921461-39b2f2aa99d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                     alt="Family">
+                                <div class="article-tag">
+                                    <span class="tag family">Family</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">New Parental Leave Policy Takes Effect Next Month</h3>
+                                <p class="article-excerpt">
+                                    The expanded policy grants 6 months paid leave for both parents, but some businesses express concerns about implementation.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="article-date">June 12, 2025</span>
+                                    <span class="article-comments">28 comments</span>
+                                </div>
+                                <div class="article-poll">
+                                    <p class="poll-question">Is 6 months sufficient for parental leave?</p>
+                                    <div class="poll-options">
+                                        <button class="poll-option-btn">Yes</button>
+                                        <button class="poll-option-btn">Should be longer</button>
+                                        <button class="poll-option-btn">Should be shorter</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="page-btn disabled"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <span class="page-dots">...</span>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Voting History Section -->
+            <section class="page-section" id="history-section">
+                <div class="section-header">
+                    <h2 class="section-title">Your Voting History</h2>
+                    <div class="filter-controls">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search your votes...">
+                            <i class="fas fa-search search"></i>
+                        </div>
+                        <select id="time-filter">
+                            <option value="all">All Time</option>
+                            <option value="month">Last Month</option>
+                            <option value="3months">Last 3 Months</option>
+                            <option value="year">Last Year</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="history-container">
+                    <div class="history-tabs">
+                        <button class="tab-btn active" data-tab="all-history">All Votes</button>
+                        <button class="tab-btn" data-tab="active">Active Polls</button>
+                        <button class="tab-btn" data-tab="closed">Closed Polls</button>
+                        <button class="tab-btn" data-tab="created">Polls You Created</button>
+                    </div>
+
+                    <div class="history-grid">
+                        <!-- History Item 1 -->
+                        <div class="history-item">
+                            <div class="poll-header theme-national">
+                                <div class="poll-category">National Identity</div>
+                                <h4 class="poll-title">National Anthem Modernization</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-status active">Active</span>
+                                    <span class="poll-date">Voted on: June 10, 2025</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should we modernize our national anthem to reflect contemporary values while preserving its essence?</p>
+                                <div class="your-vote">
+                                    <span class="vote-label">Your Vote:</span>
+                                    <span class="vote-choice">Yes, with modifications</span>
+                                </div>
+                                <div class="current-results">
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">Yes, with modifications</span>
+                                            <span class="option-percentage">42%</span>
+                                        </div>
+                                        <div class="progress-bar card1">
+                                            <div class="progress-fill" style="width: 42%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">No, keep traditional</span>
+                                            <span class="option-percentage">35%</span>
+                                        </div>
+                                        <div class="progress-bar card1">
+                                            <div class="progress-fill" style="width: 35%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">Complete rewrite</span>
+                                            <span class="option-percentage">23%</span>
+                                        </div>
+                                        <div class="progress-bar card1">
+                                            <div class="progress-fill" style="width: 23%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-outline btn-sm">Change Vote</button>
+                                <button class="btn btn-outline btn-sm">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- History Item 2 -->
+                        <div class="history-item">
+                            <div class="poll-header theme-governance">
+                                <div class="poll-category">Governance</div>
+                                <h4 class="poll-title">Term Limits for Legislators</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-status active">Active</span>
+                                    <span class="poll-date">Voted on: June 5, 2025</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should we implement term limits for national legislators to encourage new leadership?</p>
+                                <div class="your-vote">
+                                    <span class="vote-label">Your Vote:</span>
+                                    <span class="vote-choice">Yes, 2 terms max</span>
+                                </div>
+                                <div class="current-results">
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">Yes, 2 terms max</span>
+                                            <span class="option-percentage">58%</span>
+                                        </div>
+                                        <div class="progress-bar card2">
+                                            <div class="progress-fill" style="width: 58%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">No, voters decide</span>
+                                            <span class="option-percentage">32%</span>
+                                        </div>
+                                        <div class="progress-bar card2">
+                                            <div class="progress-fill" style="width: 32%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <span class="option-label">Other solution</span>
+                                            <span class="option-percentage">10%</span>
+                                        </div>
+                                        <div class="progress-bar card2">
+                                            <div class="progress-fill" style="width: 10%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-outline btn-sm">Change Vote</button>
+                                <button class="btn btn-outline btn-sm">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- History Item 3 -->
+                        <div class="history-item closed">
+                            <div class="poll-header theme-constitution">
+                                <div class="poll-category">Constitution</div>
+                                <h4 class="poll-title">Digital Privacy Rights</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-status">Closed on: May 28, 2025</span>
+                                    <span class="poll-date">Voted on: May 15, 2025</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should the constitution be amended to include explicit digital privacy rights?</p>
+                                <div class="your-vote">
+                                    <span class="vote-label">Your Vote:</span>
+                                    <span class="vote-choice">Yes, absolutely</span>
+                                </div>
+                                <div class="final-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Yes, absolutely</span>
+                                        <span class="result-value">67% (3,245 votes)</span>
+                                    </div>
+                                    
+                                    <div class="result-item">
+                                        <span class="result-label">No, current laws suffice</span>
+                                        <span class="result-value">22% (1,065 votes)</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Unsure</span>
+                                        <span class="result-value">11% (532 votes)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-outline btn-sm">View Full Results</button>
+                                <button class="btn btn-outline btn-sm">Download Report</button>
+                            </div>
+                        </div>
+
+                        <!-- History Item 4 -->
+                        <div class="history-item closed">
+                            <div class="poll-header theme-economy">
+                                <div class="poll-category">Economy</div>
+                                <h4 class="poll-title">Universal Basic Income</h4>
+                                <div class="poll-meta">
+                                    <span class="poll-status">Closed on: May 15, 2025</span>
+                                    <span class="poll-date">Voted on: May 1, 2025</span>
+                                </div>
+                            </div>
+                            <div class="poll-body">
+                                <p class="poll-question">Should our nation implement a universal basic income program to address economic inequality?</p>
+                                <div class="your-vote">
+                                    <span class="vote-label">Your Vote:</span>
+                                    <span class="vote-choice">Pilot program first</span>
+                                </div>
+                                <div class="final-results">
+                                    <div class="result-item">
+                                        <span class="result-label">Yes, immediately</span>
+                                        <span class="result-value">38% (1,845 votes)</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">Pilot program first</span>
+                                        <span class="result-value">45% (2,184 votes)</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span class="result-label">No, not feasible</span>
+                                        <span class="result-value">17% (825 votes)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="poll-footer">
+                                <button class="btn btn-outline btn-sm">View Full Results</button>
+                                <button class="btn btn-outline btn-sm">Download Report</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <button class="page-btn disabled"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reports Section -->
+            <section class="page-section" id="reports-section">
+                <div class="section-header">
+                    <h2 class="section-title">Reports & Analytics</h2>
+                    <div class="filter-controls">
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search reports...">
+                            <i class="fas fa-search search"></i>
+                        </div>
+                        <select id="report-type">
+                            <option value="all">All Reports</option>
+                            <option value="monthly">Monthly Summaries</option>
+                            <option value="category">Category Reports</option>
+                            <option value="participation">Participation Analytics</option>
+                            <option value="custom">Custom Reports</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="reports-container">
+                    <div class="reports-tabs">
+                        <button class="tab-btn active" data-tab="all-reports">All Reports</button>
+                        <button class="tab-btn" data-tab="shared">National Report</button>
+                        <button class="tab-btn" data-tab="shared">County Report</button>
+                        <button class="tab-btn" data-tab="shared">Constituency Report</button>
+                        <button class="tab-btn" data-tab="your-reports">Your Reports</button>
+                        <button class="tab-btn" data-tab="saved">Saved Reports</button>
+                        <button class="tab-btn" data-tab="shared">Shared With You</button>
+                    </div>
+
+                    <div class="reports-grid">
+                        <!-- Report 1 -->
+                        <div class="report-card">
+                            <div class="report-header">
+                                <div class="report-category">Monthly Summary</div>
+                                <h4 class="report-title">June 2025 Voting Trends Report</h4>
+                                <div class="report-meta">
+                                    <span class="report-date">Generated: July 2, 2025</span>
+                                    <span class="report-pages">12 pages</span>
+                                </div>
+                            </div>
+                            <div class="report-body">
+                                <div class="report-preview">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                         alt="Report preview">
+                                </div>
+                                <div class="report-summary">
+                                    <p>Comprehensive analysis of voting patterns, participation rates, and trending topics for June 2025. Includes demographic breakdowns and comparison to previous months.</p>
+                                    <div class="report-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-poll"></i>
+                                            <span>145 polls analyzed</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-users"></i>
+                                            <span>28,543 votes</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-footer">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="fas fa-download"></i> Download PDF
+                                </button>
+                                <button class="btn btn-outline btn-sm">
+                                    <i class="fas fa-chart-bar"></i> View Analytics
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Report 2 -->
+                        <div class="report-card">
+                            <div class="report-header">
+                                <div class="report-category">Category Report</div>
+                                <h4 class="report-title">Governance Polls Q2 2025</h4>
+                                <div class="report-meta">
+                                    <span class="report-date">Generated: July 5, 2025</span>
+                                    <span class="report-pages">8 pages</span>
+                                </div>
+                            </div>
+                            <div class="report-body">
+                                <div class="report-preview">
+                                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                         alt="Report preview">
+                                </div>
+                                <div class="report-summary">
+                                    <p>Detailed analysis of governance-related polls from April to June 2025. Covers topics like term limits, electoral reforms, and government accountability measures.</p>
+                                    <div class="report-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-poll"></i>
+                                            <span>42 polls analyzed</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-users"></i>
+                                            <span>9,876 votes</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-footer">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="fas fa-download"></i> Download PDF
+                                </button>
+                                <button class="btn btn-outline btn-sm">
+                                    <i class="fas fa-chart-bar"></i> View Analytics
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Report 3 -->
+                        <div class="report-card">
+                            <div class="report-header">
+                                <div class="report-category">Participation Analytics</div>
+                                <h4 class="report-title">Demographic Voting Patterns 2025</h4>
+                                <div class="report-meta">
+                                    <span class="report-date">Generated: June 30, 2025</span>
+                                    <span class="report-pages">15 pages</span>
+                                </div>
+                            </div>
+                            <div class="report-body">
+                                <div class="report-preview">
+                                    <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                                         alt="Report preview">
+                                </div>
+                                <div class="report-summary">
+                                    <p>Breakdown of voting participation by age, gender, region, and education level. Includes comparisons between demographic groups on key policy issues.</p>
+                                    <div class="report-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-poll"></i>
+                                            <span>All polls included</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-users"></i>
+                                            <span>45,321 voter profiles</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-footer">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="fas fa-download"></i> Download PDF
+                                </button>
+                                <button class="btn btn-outline btn-sm">
+                                    <i class="fas fa-chart-bar"></i> View Analytics
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Report 4 -->
+                        <div class="report-card">
+                            <div class="report-header">
+                                <div class="report-category">Custom Report</div>
+                                <h4 class="report-title">Your Voting Activity Summary</h4>
+                                <div class="report-meta">
+                                    <span class="report-date">Generated: July 10, 2025</span>
+                                    <span class="report-pages">5 pages</span>
+                                </div>
+                            </div>
+                            <div class="report-body">
+                                <div class="report-preview">
+                                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" 
+                                         alt="Report preview">
+                                </div>
+                                <div class="report-summary">
+                                    <p>Personalized report of your voting activity, showing how your votes compare to overall results. Includes category preferences and participation trends.</p>
+                                    <div class="report-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-poll"></i>
+                                            <span>47 polls participated</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-chart-pie"></i>
+                                            <span>8 categories</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-footer">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="fas fa-download"></i> Download PDF
+                                </button>
+                                <button class="btn btn-outline btn-sm">
+                                    <i class="fas fa-chart-bar"></i> View Analytics
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pagination">
+                        <button class="page-btn disabled"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Create Poll Section -->
+            <section class="page-section" id="create-section">
+                <div class="section-header">
+                    <h2 class="section-title">Create New Poll</h2>
+                    <div class="create-tabs" style="display: flex; margin-right:10px;">
+                        <button class="tab-btn active" data-tab="basic" style="margin-right:10px;">Basic Poll</button>
+                        <button class="tab-btn" data-tab="advanced" style="margin-right:10px;">Advanced Poll</button>
+                        <button class="tab-btn" data-tab="templates" style="margin-right:10px;">From Template</button>
+                    </div>
+                </div>
+
+                <div class="create-poll-container">
+                    <form class="create-poll-form">
+                        <div class="form-section">
+                            <h3 class="form-section-title">Poll Information</h3>
+                            <div class="form-group">
+                                <label for="poll-title" class="form-label">Poll Title*</label>
+                                <input type="text" id="poll-title" class="form-input" placeholder="What should we ask?" required>
+                                <p class="form-hint">Keep it clear and concise (max 120 characters)</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="poll-description" class="form-label">Description*</label>
+                                <textarea id="poll-description" rows="3" class="form-textarea" placeholder="Provide context for your poll question" required></textarea>
+                                <p class="form-hint">Explain the purpose and background of your poll (max 500 characters)</p>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="poll-category" class="form-label">Category*</label>
+                                    <select id="poll-category" class="form-select" required>
+                                        <option value="">Select a category</option>
+                                        <option>National Identity</option>
+                                        <option>Publicity</option>
+                                        <option>Governance</option>
+                                        <option>Economy</option>
+                                        <option>Development</option>
+                                        <option>Freedom</option>
+                                        <option>Constitution</option>
+                                        <option>Justice</option>
+                                        <option>Other(Kindly Specifiy)</option>
+                                    </select>
+                                    <div id="other-category-container" style="display: none;" aria-live="polite">
+                                        <input type="text" id="other-category-input" class="form-input" 
+                                               placeholder="Enter custom category" maxlength="30"
+                                               aria-label="Custom category specification">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="poll-duration" class="form-label">Duration*</label>
+                                    <select id="poll-duration" class="form-select" required>
+                                        <option value="">Select duration</option>
+                                        <option>1 day</option>
+                                        <option>3 days</option>
+                                        <option>1 week</option>
+                                        <option>2 weeks</option>
+                                        <option>1 month</option>
+                                        <option>Custom...</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="poll-image" class="form-label">Featured Image (Optional)</label>
+                                <div class="image-upload">
+                                    <input type="file" id="poll-image" accept="image/*">
+                                    <label for="poll-image" class="upload-label">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <span>Click to upload or drag and drop</span>
+                                        <span class="file-info">PNG, JPG up to 5MB</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3 class="form-section-title">Poll Options</h3>
+                            <div class="form-group">
+                                <label class="form-label">Options* (Minimum 2)</label>
+                                <div class="options-list">
+                                    <div class="option-item">
+                                        <input type="text" class="option-input" placeholder="Option 1" required>
+                                        <button type="button" class="option-remove">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                    <div class="option-item">
+                                        <input type="text" class="option-input" placeholder="Option 2" required>
+                                        <button type="button" class="option-remove">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                    <button type="button" class="btn btn-outline btn-sm add-option">
+                                        <i class="fas fa-plus"></i> Add Option
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="poll-type" class="form-label">Voting Type*</label>
+                                <select id="poll-type" class="form-select" required>
+                                    <option value="single">Single choice (Select one)</option>
+                                    <option value="multiple">Multiple choice (Select many)</option>
+                                    <option value="ranked">Ranked choice (Order preferences)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3 class="form-section-title">Poll Settings</h3>
+                            <div class="form-check">
+                                <input id="comments" name="comments" type="checkbox" class="check-input" checked>
+                                <div class="check-content">
+                                    <label for="comments" class="check-label">Allow comments</label>
+                                    <p class="check-description">Participants can discuss this poll</p>
+                                </div>
+
+                            </div>
+                            <div class="poll-reactions">
+                                <button class="reaction-btn" data-reaction="love"><i class="fas fa-heart"></i></button>
+                                <button class="reaction-btn" data-reaction="up"><i class="fas fa-thumbs-up"></i></button>
+                                <button class="reaction-btn" data-reaction="down"><i class="fas fa-thumbs-down"></i></button>
+                                <button class="reaction-btn" data-reaction="question"><i class="fas fa-question"></i></button>
+                                <button class="reaction-btn" data-reaction="other"><i class="fas fa-ellipsis-h"></i></button>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input id="anonymous" name="anonymous" type="checkbox" class="check-input" checked>
+                                <div class="check-content">
+                                    <label for="anonymous" class="check-label">Anonymous voting</label>
+                                    <p class="check-description">Participants' votes will be private</p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input id="results" name="results" type="checkbox" class="check-input">
+                                <div class="check-content">
+                                    <label for="results" class="check-label">Show results before voting</label>
+                                    <p class="check-description">Participants can see current results before casting their vote</p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input id="verification" name="verification" type="checkbox" class="check-input" checked>
+                                <div class="check-content">
+                                    <label for="verification" class="check-label">Require verification</label>
+                                    <p class="check-description">Participants must verify their identity to vote</p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="poll-audience" class="form-label">Audience</label>
+                                <select id="poll-audience" class="form-select">
+                                    <option value="public">Public (Visible to everyone)</option>
+                                    <option value="registered">Registered users only</option>
+                                    <option value="private">Private (Invite only)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline">
+                                Save Draft
+                            </button>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-check"></i> Publish Poll
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="poll-preview">
+                        <h3 class="preview-title">Poll Preview</h3>
+                        <div class="preview-card">
+                            <div class="preview-header theme-governance">
+                                <div class="preview-category">Governance</div>
+                                <h4 class="preview-poll-title">Your Poll Title Will Appear Here</h4>
+                                <div class="preview-meta">
+                                    <span class="preview-time">Ends in 7 days</span>
+                                </div>
+                            </div>
+                            <div class="preview-body">
+                                <p class="preview-question">Your poll question description will appear in this section to provide context for voters.</p>
+                                <div class="preview-options">
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <img src="path/to/image.jpg" class="option-image" alt="Option">
+                                            <span class="option-label">Option 1</span>
+                                            <span class="option-percentage">42%</span>
+                                        </div>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 42%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <img src="path/to/image.jpg" class="option-image" alt="Option">
+                                            <span class="option-label">Option 2</span>
+                                            <span class="option-percentage">34%</span>
+                                        </div>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 42%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="poll-option">
+                                        <div class="option-header">
+                                            <img src="path/to/image.jpg" class="option-image" alt="Option">
+                                            <span class="option-label">Option 3</span>
+                                            <span class="option-percentage">24%</span>
+                                        </div>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 42%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="preview-footer">
+                                <button class="btn btn-primary btn-sm">Vote Now</button>
+                            </div>
+                        </div>
+                        <div class="preview-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>This is a live preview that updates as you complete the form.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings Section -->
+            <section class="page-section" id="settings-section">
+                <div class="section-header">
+                    <h2 class="section-title">Account Settings</h2>
+                    <div class="settings-tabs" style="display: flex; margin-right:10px;">
+                        <button class="tab-btn active" data-tab="profile">Profile</button>
+                        <button class="tab-btn" data-tab="privacy">Privacy</button>
+                        <button class="tab-btn" data-tab="notifications">Notifications</button>
+                        <button class="tab-btn" data-tab="security">Security</button>
+                        <button class="tab-btn" data-tab="preferences">Preferences</button>
+                    </div>
+                </div>
+
+                <div class="settings-container">
+                    <div class="settings-sidebar">
+                        <div class="user-profile">
+                            <div class="profile-avatar">
+                                <img src="img/vector/Vector 2.png" alt="User Avatar">
+                                <button class="avatar-edit">
+                                    <i class="fas fa-camera"></i>
+                                </button>
+                            </div>
+                            <h3 class="profile-name">John Doe</h3>
+                            <p class="profile-email">john.</p>
+                            <div class="profile-stats">
+                                <div class="stat-item">
+                                    <span class="stat-value">47</span>
+                                    <span class="stat-label">Votes</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">Polls</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="settings-content">
+                        <!-- Profile Settings -->
+                        <div class="settings-section active" id="profile-settings">
+                            <h3 class="settings-section-title">Profile Information</h3>
+                            <form class="settings-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first-name" class="form-label">First Name</label>
+                                        <input type="text" id="first-name" class="form-input" value="John">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name" class="form-label">Last Name</label>
+                                        <input type="text" id="last-name" class="form-input" value="Doe">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="username" class="form-label">Username</label>
+                                    <input type="text" id="username" class="form-input" value="johndoe2025">
+                                    <p class="form-hint">This will be visible to other users</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="bio" class="form-label">Bio</label>
+                                    <textarea id="bio" rows="3" class="form-textarea" placeholder="Tell us about yourself">Civic engagement enthusiast passionate about democratic participation and public policy.</textarea>
+                                    <p class="form-hint">Max 200 characters</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="location" class="form-label">Location</label>
+                                    <input type="text" id="location" class="form-input" placeholder="Your location" value="Nairobi, Kenya">
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline">Cancel</button>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Privacy Settings -->
+                        <div class="settings-section" id="privacy-settings">
+                            <h3 class="settings-section-title">Privacy Settings</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label class="form-label">Profile Visibility</label>
+                                    <div class="radio-group">
+                                        <label class="radio-option">
+                                            <input type="radio" name="visibility" checked>
+                                            <span class="radio-label">Public (Anyone can see your profile and activity)</span>
+                                        </label>
+                                        <label class="radio-option">
+                                            <input type="radio" name="visibility">
+                                            <span class="radio-label">Registered Users Only (Only logged-in users can see your profile)</span>
+                                        </label>
+                                        <label class="radio-option">
+                                            <input type="radio" name="visibility">
+                                            <span class="radio-label">Private (Only you can see your profile)</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Activity Visibility</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Show my votes in public polls</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Show my comments on polls</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox">
+                                            <span class="checkbox-label">Allow others to see polls I've created</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Data Sharing</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox">
+                                            <span class="checkbox-label">Allow my anonymized data to be used for research</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Receive personalized recommendations based on my activity</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline">Cancel</button>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Notification Settings -->
+                        <div class="settings-section" id="notification-settings">
+                            <h3 class="settings-section-title">Notification Preferences</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label class="form-label">Email Notifications</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">New polls in my categories</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Poll results for polls I've voted in</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox">
+                                            <span class="checkbox-label">Weekly digest of trending polls</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Important platform updates</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Push Notifications</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Polls ending soon that I haven't voted in</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox">
+                                            <span class="checkbox-label">New comments on my polls</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" checked>
+                                            <span class="checkbox-label">Trending polls in my network</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Notification Frequency</label>
+                                    <select class="form-select">
+                                        <option>Real-time</option>
+                                        <option selected>Daily digest</option>
+                                        <option>Weekly summary</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline">Cancel</button>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Security Settings -->
+                        <div class="settings-section" id="security-settings">
+                            <h3 class="settings-section-title">Security Settings</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label for="current-password" class="form-label">Current Password</label>
+                                    <input type="password" id="current-password" class="form-input" placeholder="Enter current password">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="new-password" class="form-label">New Password</label>
+                                    <input type="password" id="new-password" class="form-input" placeholder="Enter new password">
+                                    <p class="form-hint">Must be at least 8 characters with uppercase, number and symbol</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="confirm-password" class="form-label">Confirm New Password</label>
+                                    <input type="password" id="confirm-password" class="form-input" placeholder="Confirm new password">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Two-Factor Authentication</label>
+                                    <div class="toggle-group">
+                                        <label class="toggle-switch">
+                                            <input type="checkbox">
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                        <span class="toggle-label">Enable two-factor authentication</span>
+                                    </div>
+                                    <p class="form-hint">Add an extra layer of security to your account</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Active Sessions</label>
+                                    <div class="sessions-list">
+                                        <div class="session-item current">
+                                            <div class="session-info">
+                                                <i class="fas fa-laptop"></i>
+                                                <div>
+                                                    <span class="session-device">Windows 10 - Chrome</span>
+                                                    <span class="session-location">Nairobi, Kenya (Current)</span>
+                                                    <span class="session-time">Active now</span>
+                                                </div>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm">Logout</button>
+                                        </div>
+                                        <div class="session-item">
+                                            <div class="session-info">
+                                                <i class="fas fa-mobile-alt"></i>
+                                                <div>
+                                                    <span class="session-device">iPhone 13 - Safari</span>
+                                                    <span class="session-location">Mombasa, Kenya</span>
+                                                    <span class="session-time">Last active: 2 days ago</span>
+                                                </div>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm">Logout</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline">Cancel</button>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Preference Settings -->
+                        <div class="settings-section" id="preference-settings">
+                            <h3 class="settings-section-title">Personal Preferences</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label for="theme" class="form-label">Theme</label>
+                                    <select id="theme" class="form-select">
+                                        <option>System Default</option>
+                                        <option selected>Light</option>
+                                        <option>Dark</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="language" class="form-label">Language</label>
+                                    <select id="language" class="form-select">
+                                        <option selected>English</option>
+                                        <option>Swahili</option>
+                                        <option>French</option>
+                                        <option>Spanish</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="timezone" class="form-label">Timezone</label>
+                                    <select id="timezone" class="form-select">
+                                        <option selected>(GMT+3:00) East Africa Time</option>
+                                        <option>(GMT+0:00) Greenwich Mean Time</option>
+                                        <option>(GMT-5:00) Eastern Time</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Default Poll Category</label>
+                                    <select class="form-select">
+                                        <option value="">None</option>
+                                        <option>National Identity</option>
+                                        <option selected>Governance</option>
+                                        <option>Economy</option>
+                                        <option>Development</option>
+                                        <option>Freedom</option>
+                                        <option>Constitution</option>
+                                        <option>Justice</option>
+                                    </select>
+                                    <p class="form-hint">This will be pre-selected when creating new polls</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Default Poll Duration</label>
+                                    <select class="form-select">
+                                        <option value="">None</option>
+                                        <option>1 day</option>
+                                        <option>3 days</option>
+                                        <option selected>1 week</option>
+                                        <option>2 weeks</option>
+                                        <option>1 month</option>
+                                    </select>
+                                    <p class="form-hint">This will be pre-selected when creating new polls</p>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline">Cancel</button>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+    </div>
+    
+    </div>
+     <!-- Footer -->
+     <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Tallytrack Africa</h3>
+                    <p class="footer-text">
+                        Empowering citizens through transparent, secure, and impactful public polling.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Home</a></li>
+                        <li><a href="#vote" class="footer-link">Vote</a></li>
+                        <li><a href="#create" class="footer-link">Create Poll</a></li>
+                        <li><a href="#dashboard" class="footer-link">Results</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#constitution" class="footer-link">Constitutional Polls</a></li>
+                        <li><a href="#justice" class="footer-link">Justice Corner</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Guidelines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="footer-contact">
+                        <i class="ri-mail-fill"></i><span >support@tallytrackafrica.co.ke
+                        </span> 
+                        </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2025 Tallytrack Africa. All rights reserved.
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="../private/admin-dashboard.html" class="footer-link-bottom">Admin Dashboard</a>
+                    <a href="#" class="footer-link-bottom">Privacy Policy</a>
+                    <a href="#" class="footer-link-bottom">Terms of Service</a>
+                    <a href="#" class="footer-link-bottom">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/funstinality.js"></script>
+    <script src="assets/js/voting.js"></script>
+</body>
+</html>

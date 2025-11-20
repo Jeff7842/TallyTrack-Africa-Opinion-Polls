@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack Africa logo admin.png" />
+    <link rel="stylesheet" href="../public/assets/css/auth.css"/>
+    <link rel="stylesheet" href="assets/css/admin.css"/>
+    <title>Tallytrack Africa | Admin Authentication</title>
+</head>
+<body class="auth-page admin-auth-page">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='../public/index.html#home';">
+                        <img class="logo" src="img/Tallytrack Africa logo admin.png" rel="Logo" style="scale:1.2;">
+                        <span class="logo-text" id="logo" onclick="location.href='../public/index.html#home';" style="color:#39c01b;">Tallytrack Africa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container admin-auth-container">
+        <!-- Admin Login Section -->
+        <section class="auth-section admin-login-section active" id="admin-login">
+            <div class="auth-content admin-auth-content">
+                <div class="auth-form-container admin-form-container">
+                    <div class="auth-header admin-auth-header">
+                        <div class="admin-badge">
+                            <i class="ri-shield-keyhole-fill"></i>
+                            <span>Admin Portal</span>
+                        </div>
+                        <h2 class="auth-title">Administrator Access</h2>
+                        <p class="auth-subtitle">Restricted access to authorized personnel only</p>
+                    </div>
+                    
+                    <form class="auth-form admin-auth-form" id="admin-login-form">
+                        <div class="form-group">
+                            <label for="admin-username" class="form-label">Admin ID</label>
+                            <div class="input-with-icon">
+                                <i class="ri-user-3-fill"></i>
+                                <input type="text" id="admin-username" class="form-input" placeholder="Enter admin username" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="admin-password" class="form-label">Password</label>
+                            <div class="input-with-icon">
+                                <i class="ri-lock-2-fill"></i>
+                                <input type="password" id="admin-password" class="form-input" placeholder="Enter your password" required>
+                                <button type="button" class="password-toggle active">
+                                    <i class="ri-eye-off-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="admin-2fa" class="form-label">Two-Factor Code</label>
+                            <div class="input-with-icon">
+                                <i class="ri-shield-keyhole-line"></i>
+                                <input type="text" id="admin-2fa" class="form-input" placeholder="Enter 6-digit 2FA code" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block admin-login-btn">
+                                <i class="ri-login-box-line"></i> Authenticate
+                            </button>
+                        </div>
+                        
+                        <div class="auth-footer admin-auth-footer">
+                            <p>For security assistance, contact <a href="#">system administrator</a></p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="auth-graphic admin-auth-graphic">
+                    <div class="graphic-content">
+                        <img src="img/authentication (1).svg" alt="Security concept" class="graphic-image">
+                        <div class="graphic-text">
+                            <h3 >Secure Administration</h3>
+                            <p>Access to sensitive system controls requires multi-factor authentication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Security Modal -->
+    <div class="modal" id="security-modal">
+        <div class="modal-content security-modal-content">
+            <div class="modal-header">
+                <i class="ri-shield-check-fill security-icon"></i>
+                <h3 class="modal-title">Security Verification</h3>
+            </div>
+            <div class="modal-body">
+                <p>For your security, we need to verify your identity</p>
+                
+                <div class="verification-method">
+                    <button class="btn btn-outline verification-btn active">
+                        <i class="ri-mail-fill"></i> Email Verification
+                    </button>
+                    <button class="btn btn-outline verification-btn">
+                        <i class="ri-smartphone-fill"></i> SMS Verification
+                    </button>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Enter verification code sent to ****@admin.com</label>
+                    <div class="code-inputs">
+                        <input type="text" maxlength="1" class="code-input" data-index="0">
+                        <input type="text" maxlength="1" class="code-input" data-index="1">
+                        <input type="text" maxlength="1" class="code-input" data-index="2">
+                        <input type="text" maxlength="1" class="code-input" data-index="3">
+                        <input type="text" maxlength="1" class="code-input" data-index="4">
+                        <input type="text" maxlength="1" class="code-input" data-index="5">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <button type="button" class="btn btn-primary btn-block">
+                        Verify Identity
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/admin_auth.js"></script>
+    <script src="assets/js/admin.js"></script>
+</body>
+</html>

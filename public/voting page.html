@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting Page | Tallytrack Africa</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/voting.css"/>
+    <style>
+        :root {
+            --primary-color: #2979FF;
+            --secondary-color: #00897B;
+            --progress-fill-1:linear-gradient(100deg, var(--primary-color) 0%, var(--development-lime) 50%);
+            --progress-fill-2:linear-gradient(120deg,#a8b924 0%,#00897B  50%);
+            --progress-fill-3:linear-gradient(190deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+            --progress-fill-4:linear-gradient(140deg,#2979FF 0%,#f2b808 50%);
+            --progress-fill-5:linear-gradient(70deg,#f2b808 0%,#a8b924 50%);
+            --progress-fill-6:linear-gradient(130deg,#FF1744 10%,#35eed9 50%);
+            --progress-fill-7:linear-gradient(50deg,#f2b808 0%,#f1e209 50%,#17c870f5 90%);
+            --progress-fill-8:linear-gradient(100deg,#35eed9 20%,#40C4FF 50%);
+            --dark-color: #212121;
+            --light-color: #f8f9fa;
+            --white: #ffffff;
+            --gray-light: #e2e8f0;
+            --gray-medium: #a0aec0;
+            --gray-dark: #4a5568;
+            --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            --card-radius: 12px;
+            --transition: all 0.3s ease;
+            --sidebar-width: 280px;
+            --sidebar-width: 280px;
+    --sidebar-collapsed-width: 70px;
+    --header-height: 70px;
+    --primary-color: #2979FF;
+    --secondary-color: #00897B;
+    --dark-color: #212121;
+    --light-color: #f8f9fa;
+    --white: #ffffff;
+    --gray-light: #e2e8f0;
+    --gray-medium: #a0aec0;
+    --gray-dark: #4a5568;
+    --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    --card-radius: 12px;
+    --transition: all 0.3s ease;
+    --national-green: #00C853;
+    --publicity-yellow: #f1e209;
+    --governance-blue: #2979FF;
+    --economy-gold: #f2b808;
+    --development-lime: #a8b924;
+    --freedom-sky: #40C4FF;
+    --freedom-sky-2:#35eed9;
+    --constitution-red: #FF1744;
+    --justice-teal: #00897B;
+    --justice-green:#8aa340;
+    --justice-purple: #9C27B0;
+    --primary-color: #2979FF;
+    --secondary-color: #00897B;
+    --dark-color: #212121;
+    --light-color: #f8f9fa;
+    --white: #ffffff;
+    --gray-light: #e2e8f0;
+    --gray-medium: #a0aec0;
+    --gray-dark: #4a5568;
+    --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    --card-radius: 12px;
+    --container-width: 1200px;
+    --section-padding: 3rem 0;
+    --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+            display: flex;
+        }
+
+
+        /* Main Content */
+        .main-content {
+            margin-left:-20px;
+            flex: 1;
+            padding: 5rem 3rem;
+            min-height: 117vh;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            margin-bottom: -3rem;
+            font-size: 0.9rem;
+            color: var(--gray-medium);
+            margin-top: -80px;
+        }
+
+        .breadcrumb a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb-separator {
+            margin: 0 0.5rem;
+        }
+
+        /* Voting Container */
+        .voting-container {
+            display: flex;
+            gap: 1rem;
+            width: 75%;
+            max-height: 120vh;
+            
+        }
+
+        /* Voting Card */
+        .voting-card {
+            flex: 2;
+            background: var(--white);
+            border-radius: var(--card-radius);
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+            height: fit-content;
+            margin-top: 70px;
+            margin-right: 20px;
+        }
+
+        .poll-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .poll-content {
+            padding: 1.5rem;
+        }
+
+        .poll-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+
+        .poll-description {
+            color: var(--gray-dark);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .poll-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--gray-medium);
+        }
+
+        .poll-options {
+            margin-top: 2rem;
+        }
+
+        .poll-option {
+            margin-bottom: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid var(--gray-light);
+            border-radius: var(--card-radius);
+            padding: 1rem;
+            position: relative;
+        }
+
+        .poll-option.selected {
+            border-color: var(--primary-color);
+            background-color: rgba(41, 121, 255, 0.05);
+        }
+
+        .poll-option:hover {
+            border-color: var(--primary-color);
+        }
+
+        .option-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .option-label {
+            font-weight: 500;
+        }
+
+        .option-percentage {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .progress-bar {
+            height: 6px;
+            background-color: var(--gray-light);
+            border-radius: 3px;
+            margin-top: 0.5rem;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+            background:400% 400%;
+            will-change: background-position;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+            animation: gradientRotation7 200s infinite;
+        }
+
+        .vote-button {
+            display: block;
+            width: 100%;
+            padding: 0.75rem;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: var(--card-radius);
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 2rem;
+            transition: var(--transition);
+        }
+
+        .vote-button:hover {
+            background-color: #1a68e6;
+        }
+
+        /* Comments Section */
+        .comments-section {
+            flex: 1;
+            background: var(--white);
+            border-radius: var(--card-radius);
+           margin-right: -300px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1.5;
+            height: calc(130vh - 0.2rem);
+            max-width:800%;
+            margin-bottom:5px;
+        }
+        
+        .sidebar.collapsed .comments-section{
+          margin-right: -390px;
+          max-width:1000% ;
+        }
+
+        .comment-title{
+        margin-top: 1px;
+        font-size: 27px;
+        font-weight: 700;
+        color: var(--dark-color);
+        }
+        .comments-header {
+            padding: 1.7rem 1.5rem;
+            border-bottom: 1px solid var(--primary-color);
+            display: flex;
+            justify-content: space-between;
+            
+        }
+
+        .comments-tabs {
+            display: flex;
+            gap: 2rem 1rem;
+        }
+
+        .tab-btn {
+            padding: 0.6rem 1.5rem;
+            background: none;
+            border: 1px solid black;
+            border-bottom: 1px solid black;
+            cursor: pointer;
+            color: var(--primary-color);
+            border-radius: 20px;
+            margin-bottom: 5px;
+            margin-top: 15px;
+            font-weight:600;
+    
+    
+        }
+
+        .tab-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border: 1px solid var(--primary-color);
+        }
+
+        .comments-close {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--gray-medium);
+            margin-top: -70px;
+            font-size: larger;
+        }
+
+        .comments-close:hover{
+            color: var(--constitution-red);
+            font-size: 21px;
+        }
+
+        .comments-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1.5rem;
+        }
+
+        .comment {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .comment:last-child {
+            margin-bottom: 0;
+            border-bottom: none;
+        }
+
+        .comment-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+     
+
+        .comment-avatar {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            margin-right: 0.75rem;
+            background-color: var(--gray-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-medium);
+            margin-top: 1px;
+            font-weight: 900;
+            margin-left: 0.5rem;
+            margin-bottom: 5px;
+        }
+
+        .comment-author {
+            font-weight: 800;
+            margin-right: -4.7rem;
+            margin-top: -15px;
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .comment-time {
+            font-size: 0.8rem;
+            color: var(--gray-medium);
+            margin-bottom:-22px;
+            text-align: left;
+            padding:-7.5rem;
+            transform: translateX(-0%);
+            align-items: flex-start;
+            
+        }
+
+        .comment-text {
+            margin-left: calc(32px + 0.75rem);
+        }
+
+        .comment-input-container {
+            padding: 1rem 1.5rem;
+            border-top: 1px solid var(--gray-light);
+        }
+
+        .comment-input-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .comment-input {
+            flex: 1;
+            padding: 0.95rem 1rem;
+            border: 1px solid var(--gray-light);
+            border-radius: 25px;
+            resize: none;
+            height: 50px;
+            max-height: 120px;
+            transition: var(--transition);
+        }
+
+        .comment-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 2px rgba(41, 121, 255, 0.2);
+        }
+
+        .comment-reactions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .reaction-btn {
+            background: none;
+            border: none;
+            color: var(--gray-medium);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .send-button{
+            cursor: pointer;
+            transform: translateX(-235%);
+            color: #1a68e6; 
+            transition: opacity 0.9s ease;
+        }
+        
+        .send-button:hover{
+        color: var(--economy-gold);
+        scale: 1.05;
+        transition: opacity 1.8s ease;
+        }
+
+        .reaction-btn:hover {
+            color: var(--primary-color);
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 150;
+            animation: bounce 3s infinite;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .scroll-indicator.visible {
+            opacity: 100;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0) translateX(-50%);
+            }
+            40% {
+                transform: translateY(-20px) translateX(-50%);
+            }
+            60% {
+                transform: translateY(-10px) translateX(-50%);
+            }
+        }
+
+        /* Additional Poll Cards (hidden until scrolled) */
+        .additional-polls {
+            margin-top: 3rem;
+            display: none;
+        }
+
+        .additional-polls.visible {
+            display: block;
+        }
+
+        /* N0.1*/
+@keyframes gradientRotation1 {
+    0% {
+        background-position: 0% 50%;
+        background: linear-gradient(100deg, var(--primary-color) 0%, var(--development-lime) 50%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background: linear-gradient(1900deg, var(--primary-color) 0%, var(--development-lime) 50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background: linear-gradient(280deg, var(--primary-color) 0%, var(--development-lime) 50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background: linear-gradient(370deg, var(--primary-color) 0%, var(--development-lime) 50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(460deg, var(--primary-color) 0%, var(--development-lime) 50%);
+    }
+}
+/* N0.2*/
+@keyframes gradientRotation2 {
+    0% {
+        background-position: 0% 50%;
+        background: linear-gradient(120deg,#a8b924 0%,#00897B  50%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background: linear-gradient(210deg,#a8b924 0%,#00897B  50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background: linear-gradient(300deg,#a8b924 0%,#00897B  50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background: linear-gradient(390deg,#a8b924 0%,#00897B  50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background: linear-gradient(480deg,#a8b924 0%,#00897B  50%);
+    }
+}
+/* N0.3*/
+@keyframes gradientRotation3 {
+    0% {
+        background-position: 0% 50%;
+        background: linear-gradient(190deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background: linear-gradient(280deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background: linear-gradient(370deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background:linear-gradient(460deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(550deg,#980cb1 0%,#f2b808 80%,#0000009d 105%);
+    }
+}
+/* N0.4*/
+@keyframes gradientRotation4 {
+    0% {
+        background-position: 0% 50%;
+        background:linear-gradient(140deg,#2979FF 0%,#f2b808 50%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background:linear-gradient(230deg,#2979FF 0%,#f2b808 50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background:linear-gradient(320deg,#2979FF 0%,#f2b808 50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background:linear-gradient(410deg,#2979FF 0%,#f2b808 50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(500deg,#2979FF 0%,#f2b808 50%);
+    }
+}
+/* N0.5*/
+@keyframes gradientRotation5 {
+    0% {
+        background-position: 0% 50%;
+        background:linear-gradient(70deg,#f2b808 0%,#a8b924 50%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background:linear-gradient(160deg,#f2b808 0%,#a8b924 50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background:linear-gradient(250deg,#f2b808 0%,#a8b924 50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background:linear-gradient(340deg,#f2b808 0%,#a8b924 50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(430deg,#f2b808 0%,#a8b924 50%);
+    }
+}
+/* N0.6*/
+@keyframes gradientRotation6 {
+    0% {
+        background-position: 0% 50%;
+        background:linear-gradient(130deg,#FF1744 10%,#35eed9 50%)
+    }
+    25% {
+        background-position: 50% 50%;
+        background:linear-gradient(220deg,#FF1744 10%,#35eed9 50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background:linear-gradient(310deg,#FF1744 10%,#35eed9 50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background:linear-gradient(400deg,#FF1744 10%,#35eed9 50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(490deg,#FF1744 10%,#35eed9 50%);
+    }
+}
+/* N0.7*/
+@keyframes gradientRotation7 {
+ from, to  {
+        background-position: 0% 50%;
+        background: linear-gradient(50deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    10% {
+        background-position: 25% 50%;
+        background: linear-gradient(95deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    20% {
+        background-position: 50% 50%;
+        background: linear-gradient(140deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    30% {
+        background-position: 75% 50%;
+        background: linear-gradient(195deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    40% {
+        background-position: 100% 50%;
+        background: linear-gradient(230deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    50% {
+        background-position: 25% 50%;
+        background: linear-gradient(275deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    60% {
+        background-position: 50% 70%;
+        background: linear-gradient(310deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    70% {
+        background-position: 75% 90%;
+        background: linear-gradient(355deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    80% {
+        background-position: 100% 100%;
+        background: linear-gradient(400deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    90% {
+        background-position: 25% 50%;
+        background: linear-gradient(445deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+    100% {
+        background-position: 50% 50%;
+        background: linear-gradient(490deg, #f2b808 0%, #f1e209 50%, #17c870f5 90%);
+    }
+}
+/* N0.8*/
+@keyframes gradientRotation8 {
+    0% {
+        background-position: 0% 50%;
+        background:linear-gradient(100deg,#35eed9 20%,#40C4FF 50%);
+    }
+    25% {
+        background-position: 50% 50%;
+        background:linear-gradient(190deg,#35eed9 20%,#40C4FF 50%);
+    }
+    50% {
+        background-position: 100% 50%;
+        background:linear-gradient(280deg,#35eed9 20%,#40C4FF 50%);
+    }
+    75% {
+        background-position: 50% 50%;
+        background:linear-gradient(370deg,#35eed9 20%,#40C4FF 50%);
+    }
+    100% {
+        background-position: 0% 50%;
+        background:linear-gradient(460deg,#35eed9 20%,#40C4FF 50%);
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="main-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+            
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+            <img class="logo-sidebar" src="img/Tallytrack logo 2.png" rel="Logo">
+            <span class="logo-text-sidebar" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+        </div>
+            <button class="sidebar-toggle" id="sidebar-toggle">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-page="dashboard">
+                    <a href="functionality.html#dashboard">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item active" data-page="voting">
+                    <a href="functionality.html#voting">
+                        <i class="fas fa-vote-yea"></i>
+                        <span class="nav-text">Voting</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="news">
+                    <a href="functionality.html#news">
+                        <i class="fas fa-newspaper"></i>
+                        <span class="nav-text">News & Polls</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="history">
+                    <a href="functionality.html#history-section">
+                        <i class="fas fa-history"></i>
+                        <span class="nav-text">Voting History</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="reports">
+                    <a href="functionality.html#report-section">
+                        <i class="fas fa-file-alt"></i>
+                        <span class="nav-text">Reports</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="create">
+                    <a href="functionality.html#create-section">
+                        <i class="fas fa-plus-circle"></i>
+                        <span class="nav-text">Create Poll</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="settings">
+                    <a href="functionality.html#settings-section">
+                        <i class="fas fa-cog"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="help-center">
+                <i class="fas fa-question-circle"></i>
+                <span class="nav-text">Help Center</span>
+            </div>
+            <div class="logout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span class="nav-text">Logout</span>
+            </div>
+        </div>
+    </aside>
+
+
+    <div class="main-section">
+        <!-- Navigation -->
+  <header class="header" id="header">
+      <div class="header-container">
+          <div class="header-content">
+              <div class="logo-container">
+                  <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                      <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                      <span class="logo-text" id="logo1" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                  </div>
+                  <nav class="main-nav">
+                      <a href="index.html#home" class="nav-link">Home</a>
+                      <a href="services.html" class="nav-link">Services</a>
+                      <a href="about.html" class="nav-link">About Us</a>
+                      <a href="contact.html" class="nav-link">Contact Us</a>
+                      <a href="#" class="nav-link"></a>
+                  </nav>
+              </div>
+              <div class="user-menu">
+                  <div class="user-avatar">
+                      <img src="img/vector/Vector 2.png" alt="User Avatar">
+                  </div>
+                  <span class="username">John Doe</span>
+                  <i class="fas fa-chevron-down"></i>
+              </div>
+              <button class="mobile-menu-toggle">
+                  <i class="fas fa-bars"></i>
+              </button>
+          </div>
+      </div>
+  </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="functionality.html">Dashboard</a>
+            <span class="breadcrumb-separator">/</span>
+            <a href="functionality.html#voting">Voting</a>
+            <span class="breadcrumb-separator">/</span>
+            <span>Public Transit Expansion</span>
+        </div>
+
+        <!-- Voting Container -->
+        <div class="voting-container">
+            <!-- Voting Card -->
+            <div class="voting-card">
+                <img src="https://images.unsplash.com/photo-1601758003122-53c40e686a19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                     alt="Public Transit" class="poll-image">
+                <div class="poll-content">
+                    <h1 class="poll-title">Public Transit Expansion</h1>
+                    <p class="poll-description">
+                        Proposal to expand and improve the public transportation network across the city. 
+                        This includes adding new bus routes, increasing frequency, and implementing 
+                        dedicated bus lanes to reduce congestion and improve air quality.
+                    </p>
+                    <div class="poll-meta">
+                        <span><i class="fas fa-clock"></i> Ends in 3 days</span>
+                        <span><i class="fas fa-users"></i> 1,245 votes</span>
+                    </div>
+
+                    <div class="poll-options">
+                        <div class="poll-option" data-option="yes">
+                            <div class="option-header">
+                                <span class="option-label">Yes, expand public transit</span>
+                                <span class="option-percentage">62%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 62%"></div>
+                            </div>
+                        </div>
+                        <div class="poll-option" data-option="no">
+                            <div class="option-header">
+                                <span class="option-label">No, maintain current system</span>
+                                <span class="option-percentage">38%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 38%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="vote-button">Submit Vote</button>
+                </div>
+            </div>
+
+            <!-- Comments Section -->
+            <div class="comments-section">
+                <div class="comments-header">
+                    <span class="comment-title">Comments
+                    <div class="comments-tabs">
+                        <button class="tab-btn active" data-tab="top">Top Chats</button>
+                        <button class="tab-btn" data-tab="live">Live Chats</button>
+                    </div>
+                   </span>
+                    <button class="comments-close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="comments-body">
+                    <div class="comment">
+                        <div class="comment-header">
+                            <div class="comment-avatar">SD</div>
+                            <span class="comment-author">Same Doe</span>
+                            <span class="comment-time">3 min ago</span>
+                        </div>
+                        <div class="comment-text">
+                            This expansion is crucial for reducing traffic congestion and pollution.
+                        </div>
+                    </div>
+                    <div class="comment">
+                        <div class="comment-header">
+                            <div class="comment-avatar">JS</div>
+                            <span class="comment-author">John Smith</span>
+                            <span class="comment-time">3 min ago</span>
+                        </div>
+                        <div class="comment-text">
+                            I support this, but we also need to ensure proper maintenance of the new infrastructure.
+                        </div>
+                    </div>
+                    <div class="comment">
+                        <div class="comment-header">
+                            <div class="comment-avatar">SL</div>
+                            <span class="comment-author">Sarah Lee</span>
+                            <span class="comment-time">3 min ago</span>
+                        </div>
+                        <div class="comment-text">
+                            Better public transit will make our city more livable and accessible for everyone.
+                        </div>
+                    </div>
+                    <div class="comment">
+                        <div class="comment-header">
+                            <div class="comment-avatar">DK</div>
+                            <span class="comment-author">David Kim</span>
+                            <span class="comment-time">2 min ago</span>
+                        </div>
+                        <div class="comment-text">
+                            We should also consider the costs and funding sources for this expansion.
+                        </div>
+                    </div>
+                </div>
+                <div class="comment-input-container">
+                    <div class="comment-input-wrapper">
+                        <input class="comment-input" placeholder="Add a comment...">
+                        <div class="send-button">
+                        <i class="ri-send-plane-2-fill"></i>
+                    </div>
+                        <div class="comment-reactions">
+                            <button class="reaction-btn" title="Like"><i class="far fa-thumbs-up"></i></button>
+                            <button class="reaction-btn" title="Dislike"><i class="far fa-thumbs-down"></i></button>
+                            <button class="reaction-btn" title="Heart"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Poll Cards (hidden initially) -->
+        <div class="additional-polls">
+            <!-- Poll Card 2 -->
+            <div class="voting-card" style="margin-bottom: 2rem;">
+                <img src="https://images.unsplash.com/photo-1581092921461-39b2f2aa99d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                     alt="Family Policy" class="poll-image">
+                <div class="poll-content">
+                    <h1 class="poll-title">Parental Leave Policy</h1>
+                    <p class="poll-description">
+                        Proposal to extend paid parental leave to 6 months for both parents to support family bonding and child development.
+                    </p>
+                    <div class="poll-meta">
+                        <span><i class="fas fa-clock"></i> Ends in 5 days</span>
+                        <span><i class="fas fa-users"></i> 892 votes</span>
+                    </div>
+
+                    <div class="poll-options">
+                        <div class="poll-option" data-option="yes">
+                            <div class="option-header">
+                                <span class="option-label">Yes, extend to 6 months</span>
+                                <span class="option-percentage">45%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <div class="poll-option" data-option="no">
+                            <div class="option-header">
+                                <span class="option-label">No, keep current policy</span>
+                                <span class="option-percentage">35%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 35%"></div>
+                            </div>
+                        </div>
+                        <div class="poll-option" data-option="compromise">
+                            <div class="option-header">
+                                <span class="option-label">Compromise at 4 months</span>
+                                <span class="option-percentage">20%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="vote-button">Submit Vote</button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+            <!-- More poll cards would go here -->
+        </div>
+    </div>
+    </div>
+
+       <!-- Footer -->
+       <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Tallytrack Africa</h3>
+                    <p class="footer-text">
+                        Empowering citizens through transparent, secure, and impactful public polling.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Home</a></li>
+                        <li><a href="#vote" class="footer-link">Vote</a></li>
+                        <li><a href="#create" class="footer-link">Create Poll</a></li>
+                        <li><a href="#dashboard" class="footer-link">Results</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#constitution" class="footer-link">Constitutional Polls</a></li>
+                        <li><a href="#justice" class="footer-link">Justice Corner</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Guidelines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="footer-contact">
+                        <i class="ri-mail-fill"></i><span >support@tallytrackafrica.co.ke
+                        </span> 
+                        </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2025 Tallytrack Africa. All rights reserved.
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="#" class="footer-link-bottom">Privacy Policy</a>
+                    <a href="#" class="footer-link-bottom">Terms of Service</a>
+                    <a href="#" class="footer-link-bottom">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/funstinality.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Select poll options
+            const pollOptions = document.querySelectorAll('.poll-option');
+            pollOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove selected class from all options
+                    pollOptions.forEach(opt => opt.classList.remove('selected'));
+                    
+                    // Add selected class to clicked option
+                    this.classList.add('selected');
+                });
+            });
+
+            // Toggle between comment tabs
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    // Here you would typically load different comments based on the tab
+                });
+            });
+
+            // Show scroll indicator after 5 minutes
+            setTimeout(() => {
+                document.querySelector('.scroll-indicator').classList.add('visible');
+            }, 100000); // 1.5 minutes in milliseconds
+
+            // Scroll to additional polls when indicator is clicked
+            document.querySelector('.scroll-indicator').addEventListener('click', function() {
+                const additionalPolls = document.querySelector('.additional-polls');
+                additionalPolls.classList.add('visible');
+                additionalPolls.scrollIntoView({ behavior: 'smooth' });
+                
+                // Change icon to up arrow
+                this.innerHTML = '<i class="fas fa-chevron-up"></i>';
+                
+                // Change behavior to scroll back to top
+                this.onclick = function() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    this.innerHTML = '<i class="fas fa-chevron-down"></i>';
+                    this.onclick = originalOnClick;
+                };
+                
+                // Store original onClick function
+                const originalOnClick = this.onclick;
+            });
+
+            // Auto-expand comment input when typing
+            const commentInput = document.querySelector('.comment-input');
+            commentInput.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = (this.scrollHeight) + 'px';
+            });
+        });
+    </script>
+</body>
+</html>

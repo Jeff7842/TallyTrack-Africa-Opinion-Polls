@@ -1,0 +1,2 @@
+hCaptcha= ES_2ccaf8d88af4428badf19a4689da4680
+<div class="h-captcha" data-sitekey="19306ca0-8f34-4116-9d5c-ccd0eb5e7a94" style="width:10px; scale: 0.9;" id="h-captcha" name="h-captcha-response"></div>

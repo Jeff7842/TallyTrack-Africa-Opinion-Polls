@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css"/>
+    <link rel="stylesheet" href="assets/css/contact.css"/>
+    <title>Tallytrack Africa | Contact Us</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                        <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                        <span class="logo-text" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                    </div>
+                    <nav class="main-nav">
+                        <a href="index.html#home" class="nav-link">Home</a>
+                        <a href="index.html#vote" class="nav-link">Vote</a>
+                        <a href="functionality.html" class="nav-link">Dashboard</a>
+                        <a href="services.html" class="nav-link">Services</a>
+                        <a href="index.html#create" class="nav-link">Create</a>
+                        <a href="about.html" class="nav-link active">About Us</a>
+                    </nav>
+                </div>
+                <div class="auth-container">
+                    <button class="btn btn-primary auth-btn"><a href="auth.html">Log In</a></button>
+                    <button class="btn btn-secondary auth-btn"><a href="auth.html#signup">Register</a></button>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="contact-hero-image">
+            <div class="contact-hero-overlay"></div>
+            <div class="contact-hero-content">
+                <h1 class="contact-hero-title">Let's <span class="highlight">Connect</span></h1>
+                <p class="contact-hero-subtitle">Your voice matters - reach out to us today</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Get In Touch</h2>
+                <h3 class="section-title">We'd Love to Hear From You</h3>
+                <p class="section-description">
+                    Have questions, suggestions, or feedback? Fill out the form below and we'll get back to you promptly.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select id="subject" class="form-select" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option>General Inquiry</option>
+                                <option>Technical Support</option>
+                                <option>Poll Suggestions</option>
+                                <option>Partnership Opportunities</option>
+                                <option>Media Inquiry</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" rows="5" class="form-textarea" placeholder="Type your message here..." required></textarea>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-info-container">
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">Contact Information</h3>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-method-title">Email Us</h4>
+                                <a href="mailto:support@tallytrackafrica.co.ke" class="contact-link">support@tallytrackafrica.co.ke</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-method-title">Support Hours</h4>
+                                <p class="contact-text">Monday - Friday: 8am - 5pm EAT</p>
+                                <p class="contact-text">Weekends: 10am - 4pm EAT</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-method-title">Live Chat</h4>
+                                <p class="contact-text">Available during support hours</p>
+                                <button class="btn btn-outline btn-sm">Start Chat</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Need Help?</h2>
+                <h3 class="section-title">Frequently Asked Questions</h3>
+                <p class="section-description">
+                    Quick answers to common questions about our platform and services.
+                </p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4>How do I create a poll?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Creating a poll is simple! Click on the "Create" button in the navigation menu, fill in your poll details, set your options, and publish. Your poll will be live immediately for others to vote on.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4>Is my vote anonymous?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all votes on Tallytrack Africa are completely anonymous by default. We don't store any personally identifiable information with your votes to ensure your privacy.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4>How are poll results calculated?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Results are calculated in real-time as votes come in. We use secure algorithms to ensure accuracy, and all data is verified before being displayed in our dashboards.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4>Can I share my poll on social media?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Every poll has social sharing buttons that let you easily post it to Facebook, Twitter, WhatsApp, and other platforms to increase participation.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center view-more">
+                <a href="#" class="btn btn-outline">
+                    View All FAQs
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Informed</h2>
+                <p class="newsletter-description">
+                    Subscribe to our newsletter for updates on new polls, results, and civic engagement opportunities.
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" class="newsletter-input">
+                    <button type="submit" class="btn btn-light">
+                        Subscribe
+                    </button>
+                </form>
+                <p class="newsletter-note">
+                    We respect your privacy. Unsubscribe at any time.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Tallytrack Africa</h3>
+                    <p class="footer-text">
+                        Empowering citizens through transparent, secure, and impactful public polling.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="index.html#vote" class="footer-link">Vote</a></li>
+                        <li><a href="index.html#create" class="footer-link">Create Poll</a></li>
+                        <li><a href="index.html#dashboard" class="footer-link">Results</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#constitution" class="footer-link">Constitutional Polls</a></li>
+                        <li><a href="index.html#justice" class="footer-link">Justice Corner</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Guidelines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="footer-contact">
+                        <i class="ri-mail-fill"></i><span>support@tallytrackafrica.co.ke</span> 
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2025 Tallytrack Africa. All rights reserved.
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="#" class="footer-link-bottom">Privacy Policy</a>
+                    <a href="#" class="footer-link-bottom">Terms of Service</a>
+                    <a href="#" class="footer-link-bottom">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <button class="Fab">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/contact.js"></script>
+</body>
+</html>

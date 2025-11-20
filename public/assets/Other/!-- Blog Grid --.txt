@@ -1,0 +1,172 @@
+ <!-- Blog Grid -->
+    <div class="blog-grid">
+        <!-- Blog Card 1 -->
+        <div class="blog-card" data-topic="Verita Unison" data-course="Other" data-date="2020-05-15">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Data-Science2.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>15</span>
+                    <span>Jun</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Meet Our Learners</span>
+                <h3>How Sarah transitioned from teaching to data science</h3>
+                <p>Sarah shares her journey of upskilling and landing her dream job as a data analyst in just 6 months...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 2 -->
+        <div class="blog-card" data-topic="Careers of the Future" data-course="Career Guidance" data-date="2024-11-10">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Digital-Africa.jpg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>10</span>
+                    <span>Jun</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Careers of the Future</span>
+                <h3>Top 5 emerging tech careers in Africa for 2025</h3>
+                <p>Discover the fastest growing tech careers and the skills you need to prepare for them...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 3 -->
+        <div class="blog-card" data-topic="Software Engineering" data-course="Software & IT" data-date="2025-04-05">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Web-Application.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>05</span>
+                    <span>Jun</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Software Engineering</span>
+                <h3>Building your first web app: A beginner's guide</h3>
+                <p>Step-by-step tutorial to create your first web application using HTML, CSS and JavaScript...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 4 -->
+        <div class="blog-card" data-topic="Women in Tech" data-course="Software & IT" data-date="2025-06-28">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Women-in-tech.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>28</span>
+                    <span>May</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Women in Tech</span>
+                <h3>Breaking barriers: African women in STEM</h3>
+                <p>Profiles of inspiring African women making waves in science, technology, engineering and mathematics...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 5 -->
+        <div class="blog-card" data-topic="Data Analytics" data-course="Data Science & Analysis" data-date="2024-06-20">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Data-Science-python.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>20</span>
+                    <span>May</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Data Science</span>
+                <h3>Python for data analysis: Essential libraries</h3>
+                <p>Learn about the must-know Python libraries for anyone starting their data science journey...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 6 -->
+        <div class="blog-card" data-topic="Success Stories" data-course="Other" data-date="2025-03-15">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/how_to_get_job_in_google.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>15</span>
+                    <span>March</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Success Stories</span>
+                <h3>From Verita to Google: Michael's journey</h3>
+                <p>How Michael leveraged his Verita education to land a role at one of the world's top tech companies...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 7 -->
+        <div class="blog-card" data-topic="Career Accelerator" data-course="Software & IT" data-date="2024-11-10">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/web-developer-portfolio.png" alt="Blog Post">
+                <div class="blog-date">
+                    <span>10</span>
+                    <span>Nov</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Career Accelerator</span>
+                <h3>How to build a standout tech portfolio</h3>
+                <p>Expert tips on creating a portfolio that will get you noticed by employers and clients...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 8 -->
+        <div class="blog-card" data-topic="Webinars" data-course="Software & IT" data-date="2024-09-17">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/cloud2.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>17</span>
+                    <span>Sep</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Webinars</span>
+                <h3>Upcoming webinar: Cloud computing basics</h3>
+                <p>Join our free webinar to learn the fundamentals of cloud computing and career opportunities...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 9 -->
+        <div class="blog-card" data-topic="Careers of the Future" data-course="Other" data-date="2024-11-25">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Technology.jpg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>28</span>
+                    <span>Apr</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Tech Insights</span>
+                <h3>The future of AI in African businesses</h3>
+                <p>How artificial intelligence is transforming industries across the African continent...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Blog Card 10 -->
+        <div class="blog-card" data-topic="Careers of the Future" data-course="Other" data-date="2024-11-25">
+            <div class="blog-image">
+                <img src="assets/images/Packages/Blog/Finance.jpeg" alt="Blog Post">
+                <div class="blog-date">
+                    <span>22</span>
+                    <span>Apr</span>
+                </div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-topic">Finance</span>
+                <h3>Financial literacy for professionals</h3>
+                <p>Essential money management skills every tech professional should know...</p>
+                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div> 

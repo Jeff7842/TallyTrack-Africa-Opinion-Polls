@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack Africa logo admin.png" />
+    <link rel="stylesheet" href="assets/css/admin.css" />
+    <link rel="stylesheet" href="assets/css/admin-poll.css" />
+    <title>Tallytrack Africa | Edit Poll</title>
+    <style>
+        .edit-poll-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .edit-poll-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .edit-poll-title {
+            font-size: 24px;
+            color: #333;
+        }
+        
+        .edit-poll-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .edit-poll-content {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 30px;
+        }
+        
+        .edit-poll-form {
+            background: #fff;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .edit-poll-sidebar {
+            background: #fff;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .form-section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #444;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #555;
+        }
+        
+        .form-group input[type="text"],
+        .form-group input[type="password"],
+        .form-group input[type="datetime-local"],
+        .form-group input[type="number"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid #ddd;
+            color: #555;
+        }
+        
+        .btn-danger {
+            background-color: #f44336;
+            color: white;
+        }
+        
+        .thumbnail-preview {
+            width: 100%;
+            height: 200px;
+            border: 2px dashed #ddd;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .thumbnail-preview img {
+            max-width: 100%;
+            max-height: 100%;
+            display: none;
+        }
+        
+        .thumbnail-preview .placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #999;
+        }
+        
+        .thumbnail-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .poll-option-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        
+        .option-content {
+            flex-grow: 1;
+        }
+        
+        .option-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+        }
+        
+        .poll-stats {
+            margin-top: 30px;
+        }
+        
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .stat-label {
+            font-weight: 500;
+        }
+        
+        .stat-value {
+            font-weight: 600;
+        }
+        
+        .poll-preview {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .poll-preview-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .poll-preview-description {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .poll-preview-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: #888;
+        }
+        
+        .poll-preview-options {
+            margin-top: 20px;
+        }
+        
+        .option-bar {
+            height: 30px;
+            background: #f0f0f0;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .option-bar-fill {
+            height: 100%;
+            background: #4CAF50;
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        .option-label {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-weight: 500;
+            text-shadow: 0 1px 1px rgba(0,0,0,0.3);
+        }
+        
+        .option-percentage {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-weight: 500;
+        }
+        
+        .progress-steps {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0 30px;
+        }
+        
+        .step {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            color: #999;
+            font-weight: 500;
+        }
+        
+        .step.active {
+            color: #4CAF50;
+            font-weight: 600;
+        }
+        
+        .step.completed {
+            color: #4CAF50;
+        }
+        
+        .step:not(:last-child):after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 0;
+            width: 100%;
+            height: 2px;
+            background: #eee;
+            z-index: -1;
+        }
+        
+        .step.completed:not(:last-child):after {
+            background: #4CAF50;
+        }
+        
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="edit-poll-container">
+        <div class="edit-poll-header">
+            <h1 class="edit-poll-title">Edit Poll</h1>
+            <div class="edit-poll-actions">
+                <button class="btn btn-outline" onclick="window.history.back()">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <button class="btn btn-danger" onclick="deletePoll()">
+                    <i class="fas fa-trash"></i> Delete Poll
+                </button>
+            </div>
+        </div>
+
+        <div class="progress-steps">
+            <div class="step active" data-step="1">Basic Info</div>
+            <div class="step" data-step="2">Poll Options</div>
+            <div class="step" data-step="3">Settings</div>
+            <div class="step" data-step="4">Review</div>
+        </div>
+
+        <div class="edit-poll-content">
+            <div class="edit-poll-form">
+                <!-- Step 1: Basic Information -->
+                <div class="form-step active" data-step="1">
+                    <div class="form-section">
+                        <h4 class="section-title">Poll Thumbnail</h4>
+                        <div class="thumbnail-preview" id="thumbnail-preview">
+                            <div class="placeholder">
+                                <i class="fas fa-image"></i>
+                                <span>Drag & drop or click to upload</span>
+                            </div>
+                            <img id="thumbnail-image" src="" alt="Poll Thumbnail">
+                        </div>
+                        <div class="thumbnail-actions">
+                            <button type="button" class="btn btn-outline" id="upload-thumbnail">
+                                <i class="fas fa-upload"></i> Upload
+                            </button>
+                            <button type="button" class="btn btn-outline" id="remove-thumbnail">
+                                <i class="fas fa-trash"></i> Remove
+                            </button>
+                            <input type="file" id="thumbnail-input" accept="image/*" style="display: none;">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-group">
+                            <label for="poll-title">Poll Question/Title*</label>
+                            <input type="text" id="poll-title" placeholder="Enter your poll question" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="poll-description">Description (max 200 characters)</label>
+                            <textarea id="poll-description" maxlength="200" placeholder="Brief description about the poll"></textarea>
+                            <div class="char-counter"><span id="desc-char-count">0</span>/200</div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="form-group">
+                            <label>Category*</label>
+                            <div class="category-options">
+                                <label class="category-option">
+                                    <input type="radio" name="poll-category" value="politics" checked>
+                                    <span class="category-badge politics">
+                                        <i class="fas fa-landmark"></i> Politics
+                                    </span>
+                                </label>
+                                <label class="category-option">
+                                    <input type="radio" name="poll-category" value="economy">
+                                    <span class="category-badge economy">
+                                        <i class="fas fa-chart-line"></i> Economy
+                                    </span>
+                                </label>
+                                <label class="category-option">
+                                    <input type="radio" name="poll-category" value="social">
+                                    <span class="category-badge social">
+                                        <i class="fas fa-users"></i> Social
+                                    </span>
+                                </label>
+                                <label class="category-option">
+                                    <input type="radio" name="poll-category" value="leadership">
+                                    <span class="category-badge leadership">
+                                        <i class="fas fa-user-tie"></i> Leadership
+                                    </span>
+                                </label>
+                                <label class="category-option">
+                                    <input type="radio" name="poll-category" value="development">
+                                    <span class="category-badge development">
+                                        <i class="fas fa-hard-hat"></i> Development
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section" id="leadership-fields" style="display: none;">
+                        <h4 class="section-title">Leadership Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="leadership-country">Country</label>
+                                <select id="leadership-country" onchange="updateLeadershipRegions()">
+                                    <option value="">Select Country</option>
+                                    <option value="kenya">Kenya</option>
+                                    <option value="tanzania">Tanzania</option>
+                                    <option value="uganda">Uganda</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="leadership-region">Region/County</label>
+                                <select id="leadership-region" onchange="updateLeadershipConstituencies()">
+                                    <option value="">Select Region/County</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="leadership-constituency">Constituency/District (Optional)</label>
+                            <select id="leadership-constituency">
+                                <option value="">Select Constituency/District</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Poll Options -->
+                <div class="form-step" data-step="2">
+                    <div class="form-section">
+                        <h4 class="section-title">Poll Options</h4>
+                        <div id="poll-options-container">
+                            <!-- Options will be added here dynamically -->
+                        </div>
+                        <button type="button" class="btn btn-outline" id="add-option-btn">
+                            <i class="fas fa-plus"></i> Add Option
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Settings -->
+                <div class="form-step" data-step="3">
+                    <div class="form-section">
+                        <h4 class="section-title">Poll Duration</h4>
+                        <div class="form-group">
+                            <select id="poll-duration" onchange="toggleCustomDuration()">
+                                <option value="3-days">3 Days</option>
+                                <option value="1-week">1 Week</option>
+                                <option value="2-weeks">2 Weeks</option>
+                                <option value="custom">Custom</option>
+                            </select>
+                        </div>
+                        <div id="custom-duration-fields" style="display: none;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="poll-start-date">Start Date & Time</label>
+                                    <input type="datetime-local" id="poll-start-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="poll-end-date">End Date & Time</label>
+                                    <input type="datetime-local" id="poll-end-date">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="poll-timezone">Timezone</label>
+                                <select id="poll-timezone">
+                                    <option value="GMT+3">East Africa Time (GMT+3)</option>
+                                    <option value="GMT+2">Central Africa Time (GMT+2)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4 class="section-title">Voting Type</h4>
+                        <div class="form-group">
+                            <select id="poll-voting-type">
+                                <option value="single">Single Choice</option>
+                                <option value="multiple">Multiple Choice</option>
+                                <option value="ranked">Ranked Choice</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4 class="section-title">Poll Settings</h4>
+                        <div class="settings-grid">
+                            <div class="setting-item">
+                                <label>Allow Comments</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="allow-comments" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <label>Anonymous Voting</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="anonymous-voting">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <label>Show Results Before Voting</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="show-results-before">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <label>Require Verification</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="require-verification">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4 class="section-title">Visibility</h4>
+                        <div class="form-group">
+                            <select id="poll-visibility" onchange="togglePasswordField()">
+                                <option value="public">Public</option>
+                                <option value="registered">Registered Users Only</option>
+                                <option value="private">Private (Password Protected)</option>
+                            </select>
+                        </div>
+                        <div id="private-poll-fields" style="display: none;">
+                            <div class="form-group">
+                                <label for="poll-password">Password*</label>
+                                <input type="password" id="poll-password" pattern="^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?!.*\s).{8,}$">
+                                <small class="password-hint">Must contain at least one digit, one uppercase and one lowercase letter</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Review -->
+                <div class="form-step" data-step="4">
+                    <div class="form-section">
+                        <h4 class="section-title">Review Your Poll</h4>
+                        <div class="review-card">
+                            <div class="review-thumbnail" id="review-thumbnail">
+                                <img id="review-thumbnail-img" src="" alt="Poll Thumbnail">
+                            </div>
+                            <div class="review-content">
+                                <h4 id="review-title">Poll Title</h4>
+                                <p id="review-description">Poll description will appear here</p>
+                                <div class="review-meta">
+                                    <span class="category-badge" id="review-category">Politics</span>
+                                    <span id="review-duration">3 Days</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4 class="section-title">Poll Options Preview</h4>
+                        <div class="options-preview" id="options-preview">
+                            <!-- Options will be previewed here -->
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4 class="section-title">Final Settings</h4>
+                        <div class="settings-summary">
+                            <div class="summary-item">
+                                <span class="summary-label">Voting Type:</span>
+                                <span id="summary-voting-type">Single Choice</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Visibility:</span>
+                                <span id="summary-visibility">Public</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Comments:</span>
+                                <span id="summary-comments">Enabled</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="prev-step-btn" style="display: none;">Previous</button>
+                    <button type="button" class="btn btn-primary" id="next-step-btn">Next</button>
+                    <button type="submit" class="btn btn-success" id="submit-poll-btn" style="display: none;">Save Changes</button>
+                </div>
+            </div>
+
+            <div class="edit-poll-sidebar">
+                <h3 class="section-title">Poll Statistics</h3>
+                <div class="poll-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Votes:</span>
+                        <span class="stat-value" id="total-votes">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Comments:</span>
+                        <span class="stat-value" id="total-comments">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Status:</span>
+                        <span class="stat-value" id="poll-status">Active</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Created:</span>
+                        <span class="stat-value" id="poll-created">2 days ago</span>
+                    </div>
+                </div>
+
+                <div class="poll-preview">
+                    <h4 class="poll-preview-title">Live Preview</h4>
+                    <p class="poll-preview-description">This is how your poll will appear to voters</p>
+                    <div class="poll-preview-meta">
+                        <span id="preview-category">Politics</span>
+                        <span id="preview-duration">3 Days</span>
+                    </div>
+                    <div class="poll-preview-options" id="poll-preview-options">
+                        <div class="option-bar">
+                            <div class="option-bar-fill" style="width: 60%;"></div>
+                            <span class="option-label">Option 1</span>
+                            <span class="option-percentage">60%</span>
+                        </div>
+                        <div class="option-bar">
+                            <div class="option-bar-fill" style="width: 30%;"></div>
+                            <span class="option-label">Option 2</span>
+                            <span class="option-percentage">30%</span>
+                        </div>
+                        <div class="option-bar">
+                            <div class="option-bar-fill" style="width: 10%;"></div>
+                            <span class="option-label">Option 3</span>
+                            <span class="option-percentage">10%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Get poll ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const pollId = urlParams.get('id');
+        
+        // Initialize the page with poll data
+        document.addEventListener('DOMContentLoaded', function() {
+            if (pollId) {
+                loadPollData(pollId);
+            } else {
+                alert('No poll ID specified');
+                window.location.href = 'admin-dashboard.html';
+            }
+            
+            // Initialize form functionality
+            initPollForm();
+        });
+        
+        // Function to load poll data from API
+        async function loadPollData(pollId) {
+            try {
+                // In a real app, this would fetch from your API
+                // const response = await fetch(`/api/polls/${pollId}`);
+                // const pollData = await response.json();
+                
+                // For demo purposes, we'll use sample data
+                const pollData = {
+                    id: pollId,
+                    title: "2027 Presidential Approval Ratings",
+                    description: "Latest survey results showing presidential approval ratings across all counties.",
+                    category: "leadership",
+                    thumbnail: "img/Others/Thumbanails/presidental-questioning.jpg",
+                    options: [
+                        { id: 1, title: "William Ruto", color: "#4CAF50", votes: 543, photo: "img/administration.jpg" },
+                        { id: 2, title: "Raila Odinga", color: "#2196F3", votes: 487, photo: "img/Raila odinga.jpg" },
+                        { id: 3, title: "Martha Karua", color: "#9C27B0", votes: 215, photo: "img/marthaKarua.jpg" }
+                    ],
+                    duration: "3-days",
+                    votingType: "single",
+                    allowComments: true,
+                    anonymousVoting: false,
+                    showResultsBefore: false,
+                    requireVerification: true,
+                    visibility: "public",
+                    status: "active",
+                    created: "2 days ago",
+                    totalVotes: 1245,
+                    totalComments: 89,
+                    leadershipDetails: {
+                        country: "kenya",
+                        region: "nairobi",
+                        constituency: "westlands"
+                    }
+                };
+                
+                // Populate form with poll data
+                populateForm(pollData);
+                
+                // Update statistics
+                updateStatistics(pollData);
+                
+                // Update preview
+                updatePreview(pollData);
+                
+            } catch (error) {
+                console.error('Error loading poll:', error);
+                alert('Failed to load poll data');
+                window.location.href = 'admin-poll-edit.html';
+            }
+        }
+        
+        // Function to populate form with poll data
+        function populateForm(pollData) {
+            // Basic info
+            document.getElementById('poll-title').value = pollData.title;
+            document.getElementById('poll-description').value = pollData.description;
+            document.getElementById('desc-char-count').textContent = pollData.description.length;
+            
+            // Set category
+            document.querySelector(`input[name="poll-category"][value="${pollData.category}"]`).checked = true;
+            
+            // Set thumbnail if exists
+            if (pollData.thumbnail) {
+                document.getElementById('thumbnail-image').src = pollData.thumbnail;
+                document.getElementById('thumbnail-image').style.display = 'block';
+                document.querySelector('#thumbnail-preview .placeholder').style.display = 'none';
+            }
+            
+            // Leadership details if applicable
+            if (pollData.category === 'leadership' && pollData.leadershipDetails) {
+                document.getElementById('leadership-fields').style.display = 'block';
+                document.getElementById('leadership-country').value = pollData.leadershipDetails.country;
+                updateLeadershipRegions();
+                
+                // Need timeout to allow the regions to populate before setting the value
+                setTimeout(() => {
+                    document.getElementById('leadership-region').value = pollData.leadershipDetails.region;
+                    updateLeadershipConstituencies();
+                    
+                    setTimeout(() => {
+                        document.getElementById('leadership-constituency').value = pollData.leadershipDetails.constituency;
+                    }, 100);
+                }, 100);
+            }
+            
+            // Populate options
+            const optionsContainer = document.getElementById('poll-options-container');
+            optionsContainer.innerHTML = '';
+            
+            pollData.options.forEach(option => {
+                addPollOption(option);
+            });
+            
+            // Voting type
+            document.getElementById('poll-voting-type').value = pollData.votingType;
+            
+            // Duration
+            document.getElementById('poll-duration').value = pollData.duration;
+            
+            // Settings
+            document.getElementById('allow-comments').checked = pollData.allowComments;
+            document.getElementById('anonymous-voting').checked = pollData.anonymousVoting;
+            document.getElementById('show-results-before').checked = pollData.showResultsBefore;
+            document.getElementById('require-verification').checked = pollData.requireVerification;
+            
+            // Visibility
+            document.getElementById('poll-visibility').value = pollData.visibility;
+        }
+        
+        // Function to update statistics sidebar
+        function updateStatistics(pollData) {
+            document.getElementById('total-votes').textContent = pollData.totalVotes;
+            document.getElementById('total-comments').textContent = pollData.totalComments;
+            document.getElementById('poll-status').textContent = pollData.status.charAt(0).toUpperCase() + pollData.status.slice(1);
+            document.getElementById('poll-created').textContent = pollData.created;
+        }
+        
+        // Function to update live preview
+        function updatePreview(pollData) {
+            document.getElementById('preview-category').textContent = pollData.category.charAt(0).toUpperCase() + pollData.category.slice(1);
+            document.getElementById('preview-duration').textContent = pollData.duration.replace('-', ' ');
+            
+            const previewOptions = document.getElementById('poll-preview-options');
+            previewOptions.innerHTML = '';
+            
+            // Calculate total votes for percentages
+            const totalVotes = pollData.options.reduce((sum, option) => sum + option.votes, 0);
+            
+            pollData.options.forEach(option => {
+                const percentage = totalVotes > 0 ? Math.round((option.votes / totalVotes) * 100) : 0;
+                
+                const optionElement = document.createElement('div');
+                optionElement.className = 'option-bar';
+                optionElement.innerHTML = `
+                    <div class="option-bar-fill" style="width: ${percentage}%; background-color: ${option.color}"></div>
+                    <span class="option-label">${option.title}</span>
+                    <span class="option-percentage">${percentage}%</span>
+                `;
+                previewOptions.appendChild(optionElement);
+            });
+        }
+        
+        // Function to initialize form functionality
+        function initPollForm() {
+            // Thumbnail upload
+            document.getElementById('upload-thumbnail').addEventListener('click', function() {
+                document.getElementById('thumbnail-input').click();
+            });
+            
+            document.getElementById('remove-thumbnail').addEventListener('click', resetThumbnail);
+            
+            document.getElementById('thumbnail-input').addEventListener('change', function(e) {
+                handleThumbnailUpload(e.target.files[0]);
+            });
+            
+            // Category selection
+            document.querySelectorAll('input[name="poll-category"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    if (this.value === 'leadership') {
+                        document.getElementById('leadership-fields').style.display = 'block';
+                    } else {
+                        document.getElementById('leadership-fields').style.display = 'none';
+                    }
+                });
+            });
+            
+            // Description character counter
+            document.getElementById('poll-description').addEventListener('input', function() {
+                document.getElementById('desc-char-count').textContent = this.value.length;
+            });
+            
+            // Add Option Button
+            document.getElementById('add-option-btn').addEventListener('click', addPollOption);
+            
+            // Form Navigation
+            document.getElementById('next-step-btn').addEventListener('click', goToNextStep);
+            document.getElementById('prev-step-btn').addEventListener('click', goToPrevStep);
+            
+            // Form Submission
+            document.getElementById('submit-poll-btn').addEventListener('click', submitPollForm);
+        }
+        
+        // Function to handle thumbnail upload
+        function handleThumbnailUpload(file) {
+            if (!file.type.match('image.*')) {
+                alert('Please select an image file');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const thumbnailPreview = document.getElementById('thumbnail-preview');
+                const img = document.getElementById('thumbnail-image');
+                
+                img.src = e.target.result;
+                img.style.display = 'block';
+                thumbnailPreview.querySelector('.placeholder').style.display = 'none';
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        function resetThumbnail() {
+            const thumbnailPreview = document.getElementById('thumbnail-preview');
+            const img = document.getElementById('thumbnail-image');
+            
+            img.src = '';
+            img.style.display = 'none';
+            thumbnailPreview.querySelector('.placeholder').style.display = 'flex';
+            document.getElementById('thumbnail-input').value = '';
+        }
+        
+        function addPollOption(optionData = null) {
+            const optionsContainer = document.getElementById('poll-options-container');
+            const optionId = optionData ? optionData.id : Date.now();
+            const colors = ['#4CAF50', '#2196F3', '#9C27B0', '#FF9800', '#E91E63', '#009688'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            
+            const optionHtml = `
+                <div class="poll-option" data-option-id="${optionId}">
+                    <div class="option-header">
+                        <div class="option-photo-container">
+                            ${optionData && optionData.photo ? 
+                                `<img src="${optionData.photo}" alt="${optionData.title}">` : 
+                                `<i class="fas fa-user"></i>`}
+                            <input type="file" class="option-photo-input" accept="image/*" style="display: none;">
+                        </div>
+                        <div class="option-inputs">
+                            <input type="text" class="option-title" placeholder="Option title" 
+                                   value="${optionData ? optionData.title : ''}" required>
+                            <div class="option-color-picker">
+                                <label>Color:</label>
+                                <input type="color" class="option-color" 
+                                       value="${optionData ? optionData.color : randomColor}">
+                            </div>
+                        </div>
+                        <button type="button" class="option-delete" onclick="removePollOption(this)">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+            optionsContainer.insertAdjacentHTML('beforeend', optionHtml);
+            
+            // Add event listener for photo upload if new option
+            if (!optionData) {
+                const newOption = optionsContainer.lastElementChild;
+                const photoContainer = newOption.querySelector('.option-photo-container');
+                const photoInput = newOption.querySelector('.option-photo-input');
+                
+                photoContainer.addEventListener('click', function() {
+                    photoInput.click();
+                });
+                
+                photoInput.addEventListener('change', function(e) {
+                    handleOptionPhotoUpload(e.target.files[0], photoContainer);
+                });
+            }
+        }
+        
+        function removePollOption(button) {
+            if (document.querySelectorAll('.poll-option').length <= 2) {
+                alert('A poll must have at least 2 options');
+                return;
+            }
+            
+            button.closest('.poll-option').remove();
+        }
+        
+        function handleOptionPhotoUpload(file, container) {
+            if (!file.type.match('image.*')) {
+                alert('Please select an image file');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                container.innerHTML = '';
+                const img = document.createElement('img');
+                img.src = e.target.result;
+                container.appendChild(img);
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        function toggleCustomDuration() {
+            const duration = document.getElementById('poll-duration').value;
+            const customFields = document.getElementById('custom-duration-fields');
+            
+            if (duration === 'custom') {
+                customFields.style.display = 'block';
+                
+                // Set default dates
+                const now = new Date();
+                const endDate = new Date(now.getTime() + 3 * 24 * 60 * 60 * 1000); // 3 days later
+                
+                document.getElementById('poll-start-date').value = formatDateTimeLocal(now);
+                document.getElementById('poll-end-date').value = formatDateTimeLocal(endDate);
+            } else {
+                customFields.style.display = 'none';
+            }
+        }
+        
+        function togglePasswordField() {
+            const visibility = document.getElementById('poll-visibility').value;
+            const privateFields = document.getElementById('private-poll-fields');
+            
+            if (visibility === 'private') {
+                privateFields.style.display = 'block';
+            } else {
+                privateFields.style.display = 'none';
+            }
+        }
+        
+        function formatDateTimeLocal(date) {
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            const hours = String(date.getHours()).padStart(2, '0');
+            const minutes = String(date.getMinutes()).padStart(2, '0');
+            
+            return `${year}-${month}-${day}T${hours}:${minutes}`;
+        }
+        
+        function resetFormToStep(stepNumber) {
+            // Reset all steps
+            document.querySelectorAll('.form-step').forEach(step => {
+                step.classList.remove('active');
+                step.style.display = 'none';
+            });
+            
+            // Activate the specified step
+            const activeStep = document.querySelector(`.form-step[data-step="${stepNumber}"]`);
+            activeStep.classList.add('active');
+            activeStep.style.display = 'block';
+            
+            // Reset progress steps
+            document.querySelectorAll('.step').forEach((step, index) => {
+                step.classList.remove('active', 'completed');
+                if (index + 1 === stepNumber) {
+                    step.classList.add('active');
+                } else if (index + 1 < stepNumber) {
+                    step.classList.add('completed');
+                }
+            });
+            
+            // Update navigation buttons
+            if (stepNumber === 1) {
+                document.getElementById('prev-step-btn').style.display = 'none';
+                document.getElementById('next-step-btn').style.display = 'inline-block';
+                document.getElementById('submit-poll-btn').style.display = 'none';
+            } else if (stepNumber === 4) {
+                document.getElementById('prev-step-btn').style.display = 'inline-block';
+                document.getElementById('next-step-btn').style.display = 'none';
+                document.getElementById('submit-poll-btn').style.display = 'inline-block';
+                updateReviewStep();
+            } else {
+                document.getElementById('prev-step-btn').style.display = 'inline-block';
+                document.getElementById('next-step-btn').style.display = 'inline-block';
+                document.getElementById('submit-poll-btn').style.display = 'none';
+            }
+        }
+        
+        function goToNextStep() {
+            const currentStep = document.querySelector('.form-step.active').dataset.step;
+            const nextStep = parseInt(currentStep) + 1;
+            
+            // Validate current step before proceeding
+            if (validateStep(currentStep)) {
+                resetFormToStep(nextStep);
+            }
+        }
+        
+        function goToPrevStep() {
+            const currentStep = document.querySelector('.form-step.active').dataset.step;
+            const prevStep = parseInt(currentStep) - 1;
+            resetFormToStep(prevStep);
+        }
+        
+        function validateStep(stepNumber) {
+            switch (stepNumber) {
+                case '1':
+                    // Validate basic info
+                    if (!document.getElementById('poll-title').value.trim()) {
+                        alert('Please enter a poll title');
+                        return false;
+                    }
+                    return true;
+                    
+                case '2':
+                    // Validate options
+                    const options = document.querySelectorAll('.poll-option');
+                    if (options.length < 2) {
+                        alert('Please add at least 2 options');
+                        return false;
+                    }
+                    
+                    let allOptionsValid = true;
+                    options.forEach(option => {
+                        if (!option.querySelector('.option-title').value.trim()) {
+                            allOptionsValid = false;
+                        }
+                    });
+                    
+                    if (!allOptionsValid) {
+                        alert('Please fill in all option titles');
+                        return false;
+                    }
+                    return true;
+                    
+                case '3':
+                    // Validate settings
+                    const visibility = document.getElementById('poll-visibility').value;
+                    if (visibility === 'private' && !validatePassword(document.getElementById('poll-password').value)) {
+                        alert('Password must be at least 8 characters with uppercase, lowercase, number, and no spaces');
+                        return false;
+                    }
+                    return true;
+                    
+                default:
+                    return true;
+            }
+        }
+        
+        function validatePassword(password) {
+            const regex = /^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?!.*\s).{8,}$/;
+            return regex.test(password);
+        }
+        
+        function updateReviewStep() {
+            // Update poll preview
+            const title = document.getElementById('poll-title').value;
+            const description = document.getElementById('poll-description').value;
+            const category = document.querySelector('input[name="poll-category"]:checked').value;
+            
+            document.getElementById('review-title').textContent = title;
+            document.getElementById('review-description').textContent = description || 'No description provided';
+            
+            // Update category badge
+            const categoryBadge = document.getElementById('review-category');
+            categoryBadge.className = 'category-badge ' + category;
+            categoryBadge.textContent = category.charAt(0).toUpperCase() + category.slice(1);
+            
+            // Update duration
+            const duration = document.getElementById('poll-duration').value;
+            let durationText = '';
+            switch (duration) {
+                case '3-days':
+                    durationText = '3 Days';
+                    break;
+                case '1-week':
+                    durationText = '1 Week';
+                    break;
+                case '2-weeks':
+                    durationText = '2 Weeks';
+                    break;
+                case 'custom':
+                    const startDate = document.getElementById('poll-start-date').value;
+                    const endDate = document.getElementById('poll-end-date').value;
+                    durationText = `Custom (${formatDateDisplay(startDate)} to ${formatDateDisplay(endDate)})`;
+                    break;
+            }
+            document.getElementById('review-duration').textContent = durationText;
+            
+            // Update thumbnail preview
+            const thumbnailImg = document.getElementById('thumbnail-image');
+            const reviewThumbnail = document.getElementById('review-thumbnail-img');
+            if (thumbnailImg.src) {
+                reviewThumbnail.src = thumbnailImg.src;
+                document.getElementById('review-thumbnail').style.display = 'block';
+            } else {
+                document.getElementById('review-thumbnail').style.display = 'none';
+            }
+            
+            // Update options preview
+            const optionsPreview = document.getElementById('options-preview');
+            optionsPreview.innerHTML = '';
+            
+            document.querySelectorAll('.poll-option').forEach(option => {
+                const title = option.querySelector('.option-title').value;
+                const color = option.querySelector('.option-color').value;
+                
+                const optionPreview = document.createElement('div');
+                optionPreview.className = 'option-preview';
+                optionPreview.innerHTML = `
+                    <div class="option-preview-color" style="background-color: ${color}"></div>
+                    <div class="option-preview-title">${title}</div>
+                `;
+                optionsPreview.appendChild(optionPreview);
+            });
+            
+            // Update settings summary
+            document.getElementById('summary-voting-type').textContent =
+                document.getElementById('poll-voting-type').options[document.getElementById('poll-voting-type').selectedIndex].text;
+                
+            document.getElementById('summary-visibility').textContent =
+                document.getElementById('poll-visibility').options[document.getElementById('poll-visibility').selectedIndex].text;
+                
+            document.getElementById('summary-comments').textContent =
+                document.getElementById('allow-comments').checked ? 'Enabled' : 'Disabled';
+        }
+        
+        function formatDateDisplay(dateString) {
+            if (!dateString) return '';
+            const date = new Date(dateString);
+            return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        }
+        
+        function submitPollForm(e) {
+            e.preventDefault();
+            
+            // Gather all poll data
+            const pollData = {
+                id: pollId,
+                title: document.getElementById('poll-title').value,
+                description: document.getElementById('poll-description').value,
+                category: document.querySelector('input[name="poll-category"]:checked').value,
+                thumbnail: document.getElementById('thumbnail-image').src || '',
+                options: [],
+                duration: document.getElementById('poll-duration').value,
+                votingType: document.getElementById('poll-voting-type').value,
+                settings: {
+                    allowComments: document.getElementById('allow-comments').checked,
+                    anonymousVoting: document.getElementById('anonymous-voting').checked,
+                    showResultsBefore: document.getElementById('show-results-before').checked,
+                    requireVerification: document.getElementById('require-verification').checked
+                },
+                visibility: document.getElementById('poll-visibility').value,
+                password: document.getElementById('poll-visibility').value === 'private' ?
+                    document.getElementById('poll-password').value : null
+            };
+            
+            // If custom duration, add start/end dates
+            if (pollData.duration === 'custom') {
+                pollData.startDate = document.getElementById('poll-start-date').value;
+                pollData.endDate = document.getElementById('poll-end-date').value;
+                pollData.timezone = document.getElementById('poll-timezone').value;
+            }
+            
+            // If leadership category, add location data
+            if (pollData.category === 'leadership') {
+                pollData.location = {
+                    country: document.getElementById('leadership-country').value,
+                    region: document.getElementById('leadership-region').value,
+                    constituency: document.getElementById('leadership-constituency').value
+                };
+            }
+            
+            // Gather all options
+            document.querySelectorAll('.poll-option').forEach(optionEl => {
+                const photoContainer = optionEl.querySelector('.option-photo-container');
+                const option = {
+                    title: optionEl.querySelector('.option-title').value,
+                    color: optionEl.querySelector('.option-color').value,
+                    photo: photoContainer.querySelector('img') ? photoContainer.querySelector('img').src : ''
+                };
+                pollData.options.push(option);
+            });
+            
+            // In a real app, you would send this data to your backend
+            console.log('Poll data to be submitted:', pollData);
+            
+            // Simulate API call
+            setTimeout(() => {
+                alert('Poll updated successfully!');
+                window.location.href = 'admin-poll-edit.html';
+            }, 1000);
+        }
+        
+        function deletePoll() {
+            if (confirm('Are you sure you want to delete this poll? This action cannot be undone.')) {
+                // In a real app, this would make an API call to delete the poll
+                console.log('Deleting poll:', pollId);
+                
+                // Simulate API call
+                setTimeout(() => {
+                    alert('Poll deleted successfully!');
+                    window.location.href = 'admin-poll-edit.html';
+                }, 1000);
+            }
+        }
+        
+        // Leadership location functions
+        function updateLeadershipRegions() {
+            const country = document.getElementById('leadership-country').value;
+            const regionSelect = document.getElementById('leadership-region');
+            
+            // Clear existing options
+            regionSelect.innerHTML = '<option value="">Select Region/County</option>';
+            
+            if (country === 'kenya') {
+                const counties = [
+                    'Baringo', 'Bomet', 'Bungoma', 'Busia', 'Elgeyo-Marakwet', 'Embu',
+                    'Garissa', 'Homa Bay', 'Isiolo', 'Kajiado', 'Kakamega', 'Kericho',
+                    'Kiambu', 'Kilifi', 'Kirinyaga', 'Kisii', 'Kisumu', 'Kitui', 'Kwale',
+                    'Laikipia', 'Lamu', 'Machakos', 'Makueni', 'Mandera', 'Marsabit',
+                    'Meru', 'Migori', 'Mombasa', 'Murang\'a', 'Nairobi', 'Nakuru', 'Nandi',
+                    'Narok', 'Nyamira', 'Nyandarua', 'Nyeri', 'Samburu', 'Siaya',
+                    'Taita-Taveta', 'Tana River', 'Tharaka-Nithi', 'Trans Nzoia',
+                    'Turkana', 'Uasin Gishu', 'Vihiga', 'Wajir', 'West Pokot'
+                ];
+                
+                counties.forEach(county => {
+                    const option = document.createElement('option');
+                    option.value = county.toLowerCase().replace(/\s+/g, '-');
+                    option.textContent = county;
+                    regionSelect.appendChild(option);
+                });
+            } else if (country === 'tanzania') {
+                const regions = [
+                    'Arusha', 'Dar es Salaam', 'Dodoma', 'Geita', 'Iringa', 'Kagera',
+                    'Katavi', 'Kigoma', 'Kilimanjaro', 'Lindi', 'Manyara', 'Mara',
+                    'Mbeya', 'Morogoro', 'Mtwara', 'Mwanza', 'Njombe', 'Pemba North',
+                    'Pemba South', 'Pwani', 'Rukwa', 'Ruvuma', 'Shinyanga', 'Simiyu',
+                    'Singida', 'Songwe', 'Tabora', 'Tanga', 'Unguja North', 'Unguja South'
+                ];
+                
+                regions.forEach(region => {
+                    const option = document.createElement('option');
+                    option.value = region.toLowerCase().replace(/\s+/g, '-');
+                    option.textContent = region;
+                    regionSelect.appendChild(option);
+                });
+            } else if (country === 'uganda') {
+                const regions = [
+                    'Central', 'Eastern', 'Northern', 'Western'
+                ];
+                
+                regions.forEach(region => {
+                    const option = document.createElement('option');
+                    option.value = region.toLowerCase();
+                    option.textContent = region;
+                    regionSelect.appendChild(option);
+                });
+            }
+        }
+        
+        function updateLeadershipConstituencies() {
+            const region = document.getElementById('leadership-region').value;
+            const country = document.getElementById('leadership-country').value;
+            const constituencySelect = document.getElementById('leadership-constituency');
+            
+            // Clear existing options
+            constituencySelect.innerHTML = '<option value="">Select Constituency/District</option>';
+            
+            if (!region) return;
+            
+            // In a real app, this would fetch from an API based on region/country
+            // Here we'll just simulate with some sample data
+            let constituencies = [];
+            
+            if (country === 'kenya') {
+                // Sample constituencies for some Kenyan counties
+                if (region === 'nairobi') {
+                    constituencies = [
+                        'Westlands', 'Dagoretti North', 'Dagoretti South', 'Langata',
+                        'Kibra', 'Roysambu', 'Kasarani', 'Ruaraka', 'Embakasi South',
+                        'Embakasi North', 'Embakasi Central', 'Embakasi East',
+                        'Embakasi West', 'Makadara', 'Kamukunji', 'Starehe', 'Mathare'
+                    ];
+                } else if (region === 'mombasa') {
+                    constituencies = [
+                        'Changamwe', 'Jomvu', 'Kisauni', 'Nyali', 'Likoni', 'Mvita'
+                    ];
+                } else if (region === 'kisumu') {
+                    constituencies = [
+                        'Kisumu East', 'Kisumu West', 'Kisumu Central', 'Seme',
+                        'Nyando', 'Muhoroni', 'Nyakach'
+                    ];
+                }
+            } else if (country === 'tanzania') {
+                // Sample constituencies for some Tanzanian regions
+                if (region === 'dar-es-salaam') {
+                    constituencies = [
+                        'Ilala', 'Kinondoni', 'Temeke', 'Kigamboni', 'Ubungo'
+                    ];
+                } else if (region === 'arusha') {
+                    constituencies = [
+                        'Arusha Urban', 'Arusha Rural', 'Karatu', 'Longido', 'Monduli', 'Ngorongoro'
+                    ];
+                }
+            } else if (country === 'uganda') {
+                // Sample constituencies for Ugandan regions
+                if (region === 'central') {
+                    constituencies = [
+                        'Kampala Central', 'Kawempe', 'Makindye', 'Nakawa', 'Rubaga'
+                    ];
+                }
+            }
+            
+            // Add the constituencies to the select
+            constituencies.forEach(constituency => {
+                const option = document.createElement('option');
+                option.value = constituency.toLowerCase().replace(/\s+/g, '-');
+                option.textContent = constituency;
+                constituencySelect.appendChild(option);
+            });
+        }
+    </script>
+    
+</body>
+
+</html>

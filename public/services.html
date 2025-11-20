@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack logo 2.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/services.css"/>
+    
+    
+    
+    <title>Tallytrack | Our Services</title>
+</head>
+<body>
+     <!-- Navigation -->
+     <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                        <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                        <span class="logo-text" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                    </div>
+                    <nav class="main-nav">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="functionality.html" class="nav-link">Vote</a>
+                        <a href="functionality.html" class="nav-link">Dashboard</a>
+                        <a href="services.html" class="nav-link">Services</a>
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="contact.html" class="nav-link">Contact US</a>
+                    </nav>
+                </div>
+                <div class="auth-container">
+                    <button class="btn btn-primary auth-btn"><a href="auth.html">Log In</a></button>
+                    <button class="btn btn-secondary auth-btn"><a href="auth.html#signup">Register</a></button>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+             alt="Team working together" 
+             class="hero-image" 
+             onload="this.classList.add('loaded')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Our Services</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">Empowering Change, One Solution at a Time</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl md:text-4xl font-bold text-gray-800 mb-4">What We Offer</h2>
+                <p class="section-subtitle text-lg md:text-xl text-gray-600 max-w-2xl mx-auto relative px-8">
+                    Comprehensive solutions tailored to your unique needs
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-white p-8 relative">
+                    <span class="badge bg-red-500 text-white">Popular</span>
+                    <div class="service-icon bg-gradient-to-br from-[var(--governance-blue)] to-[var(--freedom-sky)] mb-12">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Data Analytics</h3>
+                    <p class="text-gray-600 mb-6">
+                        Transform your raw data into actionable insights with our advanced analytics platform. 
+                        We help you uncover patterns and make data-driven decisions.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--governance-blue)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card bg-white p-8 relative">
+                    <div class="service-icon bg-gradient-to-br from-[var(--justice-teal)] to-[var(--justice-green)] mb-12">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Security Solutions</h3>
+                    <p class="text-gray-600 mb-6">
+                        Protect your digital assets with our comprehensive security solutions. 
+                        From encryption to threat detection, we've got you covered.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--justice-teal)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card bg-white p-8 relative">
+                    <span class="badge bg-green-500 text-white">New</span>
+                    <div class="service-icon bg-gradient-to-br from-[var(--economy-gold)] to-[var(--publicity-yellow)] mb-12">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Innovation Consulting</h3>
+                    <p class="text-gray-600 mb-6">
+                        Stay ahead of the curve with our innovation consulting services. 
+                        We help businesses adapt and thrive in rapidly changing markets.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--economy-gold)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card bg-white p-8 relative">
+                    <div class="service-icon bg-gradient-to-br from-[var(--justice-purple)] to-[var(--constitution-red)] mb-12">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Team Collaboration</h3>
+                    <p class="text-gray-600 mb-6">
+                        Enhance your team's productivity with our collaboration tools. 
+                        Streamline communication and project management in one platform.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--justice-purple)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card bg-white p-8 relative">
+                    <span class="badge bg-blue-500 text-white">Trusted</span>
+                    <div class="service-icon bg-gradient-to-br from-[var(--development-lime)] to-[var(--national-green)] mb-12">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Cloud Services</h3>
+                    <p class="text-gray-600 mb-6">
+                        Migrate to the cloud with confidence. Our scalable solutions ensure 
+                        reliability, security, and performance for your critical applications.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--development-lime)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card bg-white p-8 relative">
+                    <div class="service-icon bg-gradient-to-br from-[var(--freedom-sky-2)] to-[var(--freedom-sky)] mb-12">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Mobile Development</h3>
+                    <p class="text-gray-600 mb-6">
+                        Create engaging mobile experiences with our development team. 
+                        From concept to launch, we build apps that users love.
+                    </p>
+                    <button class="learn-more-btn w-full py-3 px-6 bg-[var(--freedom-sky-2)] text-white rounded-lg font-medium">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+           <!-- Newsletter Section -->
+           <section class="section newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Stay Informed</h2>
+                    <p class="newsletter-description">
+                        Subscribe to our newsletter for updates on new polls, results, and civic engagement opportunities.
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" class="newsletter-input">
+                        <button type="submit" class="btn btn-light">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p class="newsletter-note">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3 class="footer-title">Tallytrack Africa</h3>
+                        <p class="footer-text">
+                            Empowering citizens through transparent, secure, and impactful public polling.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Navigation</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Home</a></li>
+                            <li><a href="#vote" class="footer-link">Vote</a></li>
+                            <li><a href="#create" class="footer-link">Create Poll</a></li>
+                            <li><a href="#dashboard" class="footer-link">Results</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Resources</h4>
+                        <ul class="footer-links">
+                            <li><a href="#constitution" class="footer-link">Constitutional Polls</a></li>
+                            <li><a href="#justice" class="footer-link">Justice Corner</a></li>
+                            <li><a href="#" class="footer-link">FAQ</a></li>
+                            <li><a href="#" class="footer-link">Guidelines</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Connect</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <p class="footer-contact">
+                            <i class="ri-mail-fill"></i><span >support@tallytrackafrica.co.ke
+                            </span> 
+                            </p>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p class="copyright">
+                        &copy; 2025 Tallytrack Africa. All rights reserved.
+                    </p>
+                    <div class="footer-links-bottom">
+                        <a href="#" class="footer-link-bottom">Privacy Policy</a>
+                        <a href="#" class="footer-link-bottom">Terms of Service</a>
+                        <a href="#" class="footer-link-bottom">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <script>
+        // Intersection Observer for animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Make hero content visible
+            setTimeout(() => {
+                document.querySelector('.hero-content').classList.add('visible');
+            }, 100);
+            
+            // Observe service cards
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            document.querySelectorAll('.service-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

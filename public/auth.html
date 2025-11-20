@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack logo 2.png" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
+
+    <link rel="stylesheet" href="assets/css/auth.css"/>
+    <title>Tallytrack Africa | Authentication</title>
+</head>
+<body class="auth-page">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                        <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                        <span class="logo-text" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                    </div>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <!-- Login Section -->
+        <section class="auth-section login-section" id="login">
+            <div class="auth-content">
+                <div class="auth-form-container">
+                    <div class="auth-header">
+                        <h2 class="auth-title">Welcome Back</h2>
+                        <p class="auth-subtitle">Log in to your account to continue</p>
+                    </div>
+                    
+                    <form class="auth-form" id="login-form">
+
+                        
+                        <div class="form-group">
+                            <label for="signup-lastname" class="form-label">User Name</label>
+                            <input type="text" id="login-username" class="form-input" placeholder="Enter your user name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="login-password" class="form-label">Password</label>
+                            <input type="password" id="login-password" class="form-input" placeholder="Enter your password" required>
+                            <i class="fas fa-eye password-toggle" id="toggle-password"></i>
+                        </div>
+                        
+                        <div class="form-group recieve-form">
+                            <label for="login-identifier-type" class="form-label ">Receive code via</label>
+                            <div class="form-input select-wrapper">
+                                <i class="fab2 ri-arrow-drop-down-line"></i>
+                                <select id="login-identifier-type" class="form-input form-this" required>      
+                                <option value="email">Email</option>
+                                <option value="phone">Phone Number</option>
+                            </select>
+
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" id="email-group">
+                            <label for="login-email" class="form-label">Email Address</label>
+                            <input type="email" id="login-email" class="form-input" placeholder="example@gmail.com" required>
+                        </div>
+                        
+                        <div class="form-group" id="phone-group" style="display: none;">
+                            <label for="login-phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="login-phone" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Log In
+                            </button>
+                            <a href="#" class="forgot-password">Forgot password?</a>
+                        </div>
+                        
+                        <div class="auth-divider">
+                            <span>or</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button type="button" class="btn btn-outline btn-social">
+                                <i class="fab fa-google"></i> Continue with Google
+                            </button>
+                            <button type="button" class="btn btn-outline btn-social">
+                                <i class="fab fa-facebook-f"></i> Continue with Facebook
+                            </button>
+                        </div>
+                        
+                        <div class="auth-footer">
+                            <p>Don't have an account? <a href="#signup" class="auth-switch">Sign up</a></p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="auth-graphic">
+                    <div class="graphic-content">
+                        <img src="img/vector/authentication-1-3 (1).png" alt="Voting concept" class="graphic-image">
+                        <div class="graphic-text">
+                            <h3>Your Voice Matters</h3>
+                            <p>Participate in shaping our nation's future through transparent polling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Signup Section -->
+        <section class="auth-section signup-section" id="signup">
+            <div class="auth-content">
+                <div class="auth-graphic">
+                    <div class="graphic-content">
+                        <img src="img/vector/police-29.png" alt="Democracy concept" class="graphic-image">
+                        <div class="graphic-text">
+                            <h3>Join Our Community</h3>
+                            <p>Be part of the democratic process and make your voice heard</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="auth-form-container">
+                    <div class="auth-header">
+                        <h2 class="auth-title">Create Account</h2>
+                        <p class="auth-subtitle">Join Tallytrack Africa today</p>
+                    </div>
+                    
+                    <form class="auth-form" id="signup-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-firstname" class="form-label">First Name</label>
+                                <input type="text" id="signup-firstname" class="form-input" placeholder="Joe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-lastname" class="form-label">Last Name</label>
+                                <input type="text" id="signup-lastname" class="form-input" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signup-email" class="form-label">Email Address</label>
+                            <input type="email" id="signup-email" class="form-input" placeholder="joedoe@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signup-phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="signup-phone" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-dob" class="form-label">Date of Birth</label>
+                                <input type="date" id="signup-dob" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-gender" class="form-label">Gender</label>
+                                <select id="signup-gender" class="form-input" required>
+                                    <option value="">Select</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signup-password" class="form-label">Password</label>
+                            <input type="password" id="signup-password" class="form-input" placeholder="Create a password" required>
+                            <i class="fas fa-eye password-toggle active" id="toggle-signup-password"></i>
+                            <div class="password-hint">
+                                <span>Must be at least 8 characters with uppercase, number and symbol</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signup-confirm" class="form-label">Confirm Password</label>
+                            <input type="password" id="signup-confirm" class="form-input" placeholder="Confirm your password" required>
+                                    <i class="fas fa-eye password-toggle active" id="toggle-confirm-password"></i>
+    <div id="password-match-error" class="error-message" style="display: none;">
+        Passwords do not match
+    </div>
+                        </div>
+                        
+                        <div class="form-check">
+                            <input id="terms" name="terms" type="checkbox" class="check-input" required>
+                            <div class="check-content">
+                                <label for="terms" class="check-label">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-check">
+                            <input id="age" name="age" type="checkbox" class="check-input" required>
+                            <div class="check-content">
+                                <label for="age" class="check-label">I confirm I am 18 years or older</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-check">
+                            <input id="captcha" name="captcha" type="checkbox" class="check-input" required>
+                            <div class="check-content">
+                                <label for="captcha" class="check-label">I'm not a robot</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Create Account
+                            </button>
+                        </div>
+                        
+                        <div class="auth-footer">
+                            <p>Already have an account? <a href="#login" class="auth-switch">Log in</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Verification Modal -->
+    <div class="modal" id="verification-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Verify Your Account</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>We've sent a 7-digit verification code to your <span id="verification-method"></span>.</p>
+                <p>Please enter it below:</p>
+                
+                <div class="verification-code">
+                    <div class="code-inputs">
+                        <input type="text" maxlength="1" class="code-input" data-index="0">
+                        <input type="text" maxlength="1" class="code-input" data-index="1">
+                        <input type="text" maxlength="1" class="code-input" data-index="2">
+                        <input type="text" maxlength="1" class="code-input" data-index="3">
+                        <input type="text" maxlength="1" class="code-input" data-index="4">
+                        <input type="text" maxlength="1" class="code-input" data-index="5">
+                        <input type="text" maxlength="1" class="code-input" data-index="6">
+                    </div>
+                    
+                    <div class="timer">
+                        <span id="countdown">30</span> seconds remaining
+                    </div>
+                    
+                    <button type="button" class="btn btn-outline" id="resend-code">
+                        Resend Code
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Setup Modal -->
+    <div class="modal" id="profile-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Complete Your Profile</h3>
+            </div>
+            <div class="modal-body">
+                <form id="profile-form">
+                    <div class="form-group">
+                        <label for="username" class="form-label">Choose a Username</label>
+                        <input type="text" id="username" class="form-input" placeholder="e.g. citizen2025" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Select an Avatar</label>
+                        <div class="avatar-grid">
+                            <div class="avatar-option">
+                                <input type="radio" name="avatar" id="avatar1" value="1" required>
+                                <label for="avatar1">
+                                    <i class="ri-checkbox-circle-fill"></i> 
+                                    <img src="img/vector/Vector 2.png" alt="Avatar 1">
+                                </label>
+                            </div>
+                            <div class="avatar-option">
+                                <input type="radio" name="avatar" id="avatar2" value="2">
+                                <label for="avatar2">
+                                    <i class="ri-checkbox-circle-fill"></i> 
+                                    <img src="img/vector/Vector 3.png" alt="Avatar 2">
+                                </label>
+                            </div>
+                            <div class="avatar-option">
+                                <input type="radio" name="avatar" id="avatar3" value="3">
+                                <label for="avatar3">
+                                    <i class="ri-checkbox-circle-fill"></i>  
+                                    <img src="img/vector/Vector 10.png" alt="Avatar 3">
+                                </label>
+                            </div>
+                            <div class="avatar-option">
+                                <input type="radio" name="avatar" id="avatar4" value="4">
+                                <label for="avatar4">
+                                    <i class="ri-checkbox-circle-fill"></i>
+                                    <img src="img/vector/Vector 9.png" alt="Avatar 4">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Complete Setup
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

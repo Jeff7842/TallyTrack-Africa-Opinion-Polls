@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="shortcut icon" type="image/png" href="Img/Tallytrack logo 2.png"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css"/>
+    <title>Tallytrack Africa | HomePage</title>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-wrapper" onclick="location.href='index.html#home';">
+                        <img class="logo" src="img/Tallytrack logo 2.png" rel="Logo">
+                        <span class="logo-text" id="logo" onclick="location.href='index.html#home';">Tallytrack Africa</span>
+                    </div>
+                    <nav class="main-nav">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#vote" class="nav-link">Vote</a>
+                        <a href="functionality.html" class="nav-link">Dashboard</a>
+                        <a href="services.html" class="nav-link">Services</a>
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="contact.html" class="nav-link">Contact Us</a>
+                    </nav>
+                </div>
+                <div class="auth-container">
+                    <button class="btn btn-primary auth-btn"><a href="auth.html">Log In</a></button>
+                    <button class="btn btn-secondary auth-btn"><a href="auth.html#signup">Register</a></button>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" style="opacity:0;">
+                    <h1 class="hero-title" style="opacity:0;">
+                        <span>Your Voice</span>
+                        <span class="highlight">Matters</span>
+                    </h1>
+                    <p class="hero-description" style="opacity:0;">
+                        Participate in shaping our nation's future through transparent, secure, and impactful public polling.
+                    </p>
+                    <div class="hero-buttons" style="opacity:0;">
+                        <a href="functionality.html" class="btn btn-primary">Vote Now</a>
+                        <a href="functionality.html#create-section" class="btn btn-secondary">Create Poll</a>
+                    </div>
+                </div>
+                <div class="hero-image" style="opacity:0;">
+                    <img src="img/Others/Landing 1 pic.png" 
+                         alt="People voting" 
+                         class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section section-animate" id="about" data-scroll="fade-in" style="opacity:0;">
+        <div class="container">
+            <div class="section-header" data-scroll="fade-in">
+                <h2 class="section-subtitle">About Us</h2>
+                <h3 class="section-title">Our Mission for Democratic Engagement</h3>
+                <p class="section-description">
+                    Building a platform where every voice contributes to our collective future
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content" data-scroll="slide-left">
+                    <h4 class="about-subtitle">Who We Are</h4>
+                    <p class="about-text">
+                        Tallytrack Africa is a non-partisan platform dedicated to amplifying citizen voices in governance 
+                        and policy-making. Founded in 2025, we believe in the power of technology to strengthen democratic 
+                        participation.
+                    </p>
+                    <p class="about-text">
+                        Our team consists of technologists, civic activists, and policy experts committed to creating 
+                        transparent tools for public engagement.
+                    </p>
+                    <div class="about-buttons">
+                        <button class="btn btn-primary">Learn More</button>
+                        <button class="btn btn-outline">Our Partners</button>
+                    </div>
+                </div>
+                <div class="about-image-container" style="opacity:90;"  data-scroll="slide-right">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" 
+                         alt="Team meeting" 
+                         class="about-img">
+                    <div class="about-badge">
+                        <div class="badge-content">
+                            <div class="badge-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="badge-text">
+                                <p class="badge-label">Trusted by</p>
+                                <p class="badge-value">50K+ Citizens</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Themes Section -->
+    <section class="section themes-section section-animate">
+        <div class="container">
+          <div class="section-header section-animate" data-scroll="fade-in">
+                <h2 class="section-subtitle">Key Themes</h2>
+                <h3 class="section-title">Pillars of Our Democracy</h3>
+                <p class="section-description">
+                    Explore polls across fundamental aspects of our society
+                </p>
+            </div>
+
+            <div class="themes-grid">
+                <!-- National Identity -->
+                <div class="card theme-card delay-1" data-scroll="fade-in" >
+                    <div class="theme-header theme-national">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-flag theme-icon national-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">National Identity</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about cultural heritage, national symbols, and shared values</p>
+                    </div>
+                </div>
+
+                <!-- Publicity -->
+                <div class="card theme-card delay-2" data-scroll="fade-in">
+                    <div class="theme-header theme-publicity">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-bullhorn theme-icon publicity-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Publicity</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about media, information access, and public discourse</p>
+                    </div>
+                </div>
+
+                <!-- Governance -->
+                <div class="card theme-card delay-3" data-scroll="fade-in">
+                    <div class="theme-header theme-governance">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-landmark theme-icon governance-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Governance</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about government policies, leadership, and public services</p>
+                    </div>
+                </div>
+
+                <!-- Economy -->
+                <div class="card theme-card delay-4" data-scroll="fade-in">
+                    <div class="theme-header theme-economy">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-chart-line theme-icon economy-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Economy</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about jobs, businesses, taxes, and economic policies</p>
+                    </div>
+                </div>
+
+                <!-- Development -->
+                <div class="card theme-card delay-1" data-scroll="fade-in">
+                    <div class="theme-header theme-development">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-city theme-icon development-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Development</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about infrastructure, technology, and urban/rural development</p>
+                    </div>
+                </div>
+
+                <!-- Freedom -->
+                <div class="card theme-card delay-2" data-scroll="fade-in">
+                    <div class="theme-header theme-freedom">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-dove theme-icon freedom-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Freedom</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about civil liberties, human rights, and personal freedoms</p>
+                    </div>
+                </div>
+
+                <!-- Constitution -->
+                <div class="card theme-card delay-3" data-scroll="fade-in">
+                    <div class="theme-header theme-constitution">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-gavel theme-icon constitution-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Constitution</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about constitutional matters, amendments, and legal frameworks</p>
+                    </div>
+                </div>
+
+                <!-- Justice -->
+                <div class="card theme-card delay-5" data-scroll="fade-in">
+                    <div class="theme-header theme-justice">
+                        <div class="theme-icon-container">
+                            <div class="theme-icon-wrapper">
+                                <i class="fas fa-balance-scale theme-icon justice-icon"></i>
+                            </div>
+                            <div class="theme-title-wrapper">
+                                <h3 class="theme-title">Justice</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="theme-body">
+                        <p class="theme-description">Polls about judicial matters, fairness, and accountability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Polls Section -->
+    <section id="vote" class="section polls-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Active Polls</h2>
+                <h3 class="section-title">Cast Your Vote Today</h3>
+                <p class="section-description">
+                    Participate in current polls and make your voice heard
+                </p>
+            </div>
+
+            <!-- Poll Categories Tabs -->
+            <div class="polls-tabs">
+                <nav class="tabs-nav">
+                    <a href="#" class="tab-link active">All Polls</a>
+                    <a href="#" class="tab-link">Trending</a>
+                    <a href="#" class="tab-link">Ending Soon</a>
+                    <a href="#" class="tab-link">Government</a>
+                    <a href="#" class="tab-link">Community</a>
+                    <a href="#" class="tab-link">Constitutional</a>
+                </nav>
+            </div>
+
+            <!-- Poll Cards -->
+            <div class="polls-grid">
+                <!-- Poll Card 1 -->
+                <div class="card poll-card delay-5" data-scroll="fade-in">
+                    <div class="poll-header theme-national">
+                        <div class="poll-header-content">
+                            <div>
+                                <h3 class="poll-title">National Anthem Modernization</h3>
+                                <p class="poll-time">Ends in 3 days</p>
+                            </div>
+                            <div class="poll-icon-wrapper">
+                                <i class="fas fa-music poll-icon national-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should we modernize our national anthem to reflect contemporary values while preserving its essence?</p>
+                        
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, with modifications</span>
+                                    <span class="option-percentage">42%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 42%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, keep traditional</span>
+                                    <span class="option-percentage">35%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 35%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Complete rewrite</span>
+                                    <span class="option-percentage">23%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 23%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-footer">
+                            <span class="poll-meta">1,245 votes • 12 comments</span>
+                            <button class="btn btn-primary btn-sm">Vote Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poll Card 2 -->
+                <div class="card poll-card delay-2" data-scroll="fade-in">
+                    <div class="poll-header theme-governance">
+                        <div class="poll-header-content">
+                            <div>
+                                <h3 class="poll-title">Term Limits for Legislators</h3>
+                                <p class="poll-time">Ends in 1 week</p>
+                            </div>
+                            <div class="poll-icon-wrapper">
+                                <i class="fas fa-user-tie poll-icon governance-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should we implement term limits for national legislators to encourage new leadership?</p>
+                        
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, 2 terms max</span>
+                                    <span class="option-percentage">58%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 58%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, voters decide</span>
+                                    <span class="option-percentage">32%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 32%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Other solution</span>
+                                    <span class="option-percentage">10%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 10%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-footer">
+                            <span class="poll-meta">2,187 votes • 45 comments</span>
+                            <button class="btn btn-primary btn-sm">Vote Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Poll Card 3 -->
+                <div class="card poll-card delay-3" data-scroll="fade-in">
+                    <div class="poll-header theme-economy">
+                        <div class="poll-header-content">
+                            <div>
+                                <h3 class="poll-title">Universal Basic Income</h3>
+                                <p class="poll-time">Ends in 5 days</p>
+                            </div>
+                            <div class="poll-icon-wrapper">
+                                <i class="fas fa-hand-holding-usd poll-icon economy-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="poll-body">
+                        <p class="poll-question">Should our nation implement a universal basic income program to address economic inequality?</p>
+                        
+                        <div class="poll-options">
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Yes, immediately</span>
+                                    <span class="option-percentage">38%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">Pilot program first</span>
+                                    <span class="option-percentage">45%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 45%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="poll-option">
+                                <div class="option-header">
+                                    <span class="option-label">No, not feasible</span>
+                                    <span class="option-percentage">17%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 17%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-footer">
+                            <span class="poll-meta">3,012 votes • 87 comments</span>
+                            <button class="btn btn-primary btn-sm">Vote Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center view-more">
+                <button class="btn btn-outline">
+                    View All Polls
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Poll Section -->
+    
+
+    <!-- Results Dashboard -->
+    <section id="dashboard" class="section dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Results Dashboard</h2>
+                <h3 class="section-title">Insights from the People</h3>
+                <p class="section-description">
+                    Visual representation of poll results and trends
+                </p>
+            </div>
+
+            <div class="card dashboard-card">
+                <div class="dashboard-content">
+                    <div class="dashboard-header">
+                        <div>
+                            <h3 class="dashboard-title">Recent Poll Results</h3>
+                            <p class="dashboard-subtitle">Visual breakdown of voting patterns</p>
+                        </div>
+                        <div class="dashboard-controls">
+                            <select id="time-period" class="dashboard-select">
+                                <option>Last 7 days</option>
+                                <option>Last 30 days</option>
+                                <option>Last 3 months</option>
+                                <option>Last year</option>
+                                <option>All time</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="charts-grid">
+                        <!-- Chart 1 -->
+                        <div class="chart-container">
+                            <h4 class="chart-title">National Anthem Modernization</h4>
+                            <div class="chart-wrapper">
+                                <canvas id="chart1"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Chart 2 -->
+                        <div class="chart-container">
+                            <h4 class="chart-title">Term Limits for Legislators</h4>
+                            <div class="chart-wrapper">
+                                <canvas id="chart2"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Chart 3 -->
+                        <div class="chart-container">
+                            <h4 class="chart-title">Universal Basic Income</h4>
+                            <div class="chart-wrapper">
+                                <canvas id="chart3"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Chart 4 -->
+                        <div class="chart-container">
+                            <h4 class="chart-title">Digital Privacy Rights Amendment</h4>
+                            <div class="chart-wrapper">
+                                <canvas id="chart4"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trend-chart-container">
+                        <h4 class="chart-title">Participation Trends</h4>
+                        <div class="trend-chart-wrapper">
+                            <canvas id="trendChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Constitutional Polls -->
+    <section id="constitution" class="section constitution-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Constitutional Matters</h2>
+                <h3 class="section-title">Shape Our Foundation</h3>
+                <p class="section-description">
+                    Participate in polls about our nation's fundamental laws
+                </p>
+            </div>
+
+            <div class="card featured-poll-card delay-4" data-scroll="fade-in">
+                <div class="featured-poll-header theme-constitution">
+                    <div class="featured-poll-header-content">
+                        <div>
+                            <h3 class="featured-poll-title">Current Constitutional Poll</h3>
+                            <p class="featured-poll-meta">Featured • Ends in 2 days</p>
+                        </div>
+                        <div class="featured-poll-icon">
+                            <i class="fas fa-file-contract constitution-icon"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-poll-body">
+                    <h4 class="featured-poll-question">Should the constitution explicitly guarantee environmental rights?</h4>
+                    <p class="featured-poll-description">This amendment would recognize the right to a healthy environment and impose duties on the government to protect ecological systems for present and future generations.</p>
+                    
+                    <div class="featured-poll-options">
+                        <div class="poll-option">
+                            <div class="option-header">
+                                <span class="option-label">Yes, as a fundamental right</span>
+                                <span class="option-percentage">52%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 52%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-option">
+                            <div class="option-header">
+                                <span class="option-label">Yes, but with limitations</span>
+                                <span class="option-percentage">28%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 28%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-option">
+                            <div class="option-header">
+                                <span class="option-label">No, current laws suffice</span>
+                                <span class="option-percentage">15%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="poll-option">
+                            <div class="option-header">
+                                <span class="option-label">Unsure</span>
+                                <span class="option-percentage">5%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 5%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="featured-poll-footer">
+                        <span class="poll-meta">5,432 votes • 231 comments</span>
+                        <button class="btn btn-primary btn-sm">Vote Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="past-polls-grid">
+                <!-- Past Constitutional Poll 1 -->
+                <div class="card past-poll-card delay-5" data-scroll="fade-in">
+                    <div class="past-poll-body">
+                        <div class="past-poll-header">
+                            <div>
+                                <span class="status-badge closed">
+                                    Closed
+                                </span>
+                                <h4 class="past-poll-title">Presidential Age Limit Amendment</h4>
+                            </div>
+                            <div class="past-poll-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                        </div>
+                        <p class="past-poll-question">Should the constitution be amended to remove the upper age limit for presidential candidates?</p>
+                        
+                        <div class="past-poll-result">
+                            <div class="result-labels">
+                                <span>Yes: 62%</span>
+                                <span>No: 38%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 62%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="past-poll-footer">
+                            <span class="poll-meta">Closed 2 weeks ago • 4,321 votes</span>
+                            <button class="btn btn-outline btn-sm">
+                                View Results
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Past Constitutional Poll 2 -->
+                <div class="card past-poll-card delay-1" data-scroll="fade-in">
+                    <div class="past-poll-body">
+                        <div class="past-poll-header">
+                            <div>
+                                <span class="status-badge closed">
+                                    Closed
+                                </span>
+                                <h4 class="past-poll-title">Term Limits for Supreme Court</h4>
+                            </div>
+                            <div class="past-poll-icon">
+                                <i class="fas fa-gavel"></i>
+                            </div>
+                        </div>
+                        <p class="past-poll-question">Should Supreme Court justices have fixed 18-year terms instead of lifetime appointments?</p>
+                        
+                        <div class="past-poll-result">
+                            <div class="result-labels">
+                                <span>Yes: 78%</span>
+                                <span>No: 22%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 78%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="past-poll-footer">
+                            <span class="poll-meta">Closed 1 month ago • 6,543 votes</span>
+                            <button class="btn btn-outline btn-sm">
+                                View Results
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center view-more">
+                <button class="btn btn-outline">
+                    View All Constitutional Polls
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Justice Corner -->
+    <section id="justice" class="section justice-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Justice Corner</h2>
+                <h3 class="section-title">Transparency & Accountability</h3>
+                <p class="section-description">
+                    Ensuring fairness and integrity in our democratic processes
+                </p>
+            </div>
+
+            <div class="justice-banner">
+                <div class="banner-content">
+                    <div class="banner-header">
+                        <div class="banner-text">
+                            <h3 class="banner-title">Poll Integrity Dashboard</h3>
+                            <p class="banner-subtitle">Real-time monitoring of voting patterns and anomalies</p>
+                        </div>
+                        <div class="banner-action">
+                            <button class="btn btn-light">
+                                View Full Report
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="banner-stats">
+                        <div class="stat-card">
+                            <div class="stat-content">
+                                <div class="stat-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="stat-text">
+                                    <p class="stat-label">Verified Votes</p>
+                                    <p class="stat-value">98.7%</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-content">
+                                <div class="stat-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="stat-text">
+                                    <p class="stat-label">Anomalies Detected</p>
+                                    <p class="stat-value">0.2%</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-content">
+                                <div class="stat-icon">
+                                    <i class="fas fa-user-shield"></i>
+                                </div>
+                                <div class="stat-text">
+                                    <p class="stat-label">Active Moderators</p>
+                                    <p class="stat-value">47</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="justice-content">
+                <!-- Transparency Report -->
+                <div class="card justice-card">
+                    <div class="justice-card-content">
+                        <div class="justice-card-header">
+                            <div>
+                                <h3 class="justice-card-title">Transparency Report</h3>
+                                <p class="justice-card-subtitle">Quarterly summary of platform integrity</p>
+                            </div>
+                            <div class="justice-card-icon">
+                                <i class="fas fa-file-invoice"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="justice-stats-grid">
+                            <div class="justice-stat">
+                                <div class="justice-stat-content">
+                                    <p class="justice-stat-label">Total Polls</p>
+                                    <p class="justice-stat-value">1,245</p>
+                                </div>
+                            </div>
+                            
+                            <div class="justice-stat">
+                                <div class="justice-stat-content">
+                                    <p class="justice-stat-label">Total Votes</p>
+                                    <p class="justice-stat-value">287,543</p>
+                                </div>
+                            </div>
+                            
+                            <div class="justice-stat">
+                                <div class="justice-stat-content">
+                                    <p class="justice-stat-label">Avg. Participation</p>
+                                    <p class="justice-stat-value">231</p>
+                                </div>
+                            </div>
+                            
+                            <div class="justice-stat">
+                                <div class="justice-stat-content">
+                                    <p class="justice-stat-label">Resolved Issues</p>
+                                    <p class="justice-stat-value">14</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="justice-card-action">
+                            <button class="btn btn-outline">
+                                Download Full Report
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Report an Issue -->
+                <div class="card justice-card">
+                    <div class="justice-card-content">
+                        <div class="justice-card-header">
+                            <div>
+                                <h3 class="justice-card-title">Report an Issue</h3>
+                                <p class="justice-card-subtitle">Help us maintain platform integrity</p>
+                            </div>
+                            <div class="justice-card-icon">
+                                <i class="fas fa-flag"></i>
+                            </div>
+                        </div>
+                        
+                        <form class="report-form">
+                            <div class="form-group">
+                                <label for="issue-type" class="form-label">Issue Type</label>
+                                <select id="issue-type" class="form-select">
+                                    <option>Voting Irregularity</option>
+                                    <option>Poll Misinformation</option>
+                                    <option>Technical Problem</option>
+                                    <option>Abusive Content</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="issue-description" class="form-label">Description</label>
+                                <textarea id="issue-description" rows="3" class="form-textarea" placeholder="Please describe the issue in detail"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <button type="submit" class="btn btn-primary">
+                                    Submit Report
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="section services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Our Services</h2>
+                <h3 class="section-title">How We Empower Democracy</h3>
+                <p class="section-description">
+                    Comprehensive tools for civic engagement and policy feedback
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-vote-yea"></i>
+                        </div>
+                        <h4 class="service-title">Public Opinion Polling</h4>
+                        <p class="service-description">
+                            Create and participate in secure, verifiable polls on important civic issues with our 
+                            blockchain-backed voting system.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h4 class="service-title">Data Visualization</h4>
+                        <p class="service-description">
+                            Interactive dashboards that transform complex polling data into understandable insights 
+                            for policymakers and citizens.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="service-title">Community Engagement</h4>
+                        <p class="service-description">
+                            Tools for local communities to organize discussions, build consensus, and present 
+                            unified positions to government.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h4 class="service-title">Policy Analysis</h4>
+                        <p class="service-description">
+                            Non-partisan breakdowns of proposed legislation with impact assessments and public 
+                            sentiment tracking.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h4 class="service-title">Legislative Tracking</h4>
+                        <p class="service-description">
+                            Follow bills through the legislative process and see how your representatives vote 
+                            compared to public opinion.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="card service-card">
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="service-title">Integrity Monitoring</h4>
+                        <p class="service-description">
+                            Advanced algorithms and human moderators ensure poll integrity and prevent manipulation 
+                            of results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media & Articles Section -->
+    <section class="section media-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Media & Articles</h2>
+                <h3 class="section-title">Latest News & Insights</h3>
+                <p class="section-description">
+                    Stay informed about civic engagement and democratic innovation
+                </p>
+            </div>
+
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <div class="card article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Digital democracy" 
+                             class="article-img">
+                        <div class="article-tag">
+                            <span class="tag technology">Technology</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>January 15, 2025</span>
+                            <span class="divider">•</span>
+                            <span>8 min read</span>
+                        </div>
+                        <h4 class="article-title">How Digital Platforms Are Revolutionizing Civic Engagement</h4>
+                        <p class="article-excerpt">
+                            Exploring the transformative potential of technology in bridging the gap between citizens and policymakers.
+                        </p>
+                        <a href="#" class="article-link">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="card article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Youth voting" 
+                             class="article-img">
+                        <div class="article-tag">
+                            <span class="tag youth">Youth</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>May 28, 2025</span>
+                            <span class="divider">•</span>
+                            <span>6 min read</span>
+                        </div>
+                        <h4 class="article-title">Engaging the Next Generation in Democratic Processes</h4>
+                        <p class="article-excerpt">
+                            Innovative approaches to increasing political participation among 18-30 year olds in the digital age.
+                        </p>
+                        <a href="#" class="article-link">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="card article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                             alt="Data security" 
+                             class="article-img">
+                        <div class="article-tag">
+                            <span class="tag security">Security</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span>April 10, 2025</span>
+                            <span class="divider">•</span>
+                            <span>10 min read</span>
+                        </div>
+                        <h4 class="article-title">Ensuring Security and Privacy in Digital Voting Systems</h4>
+                        <p class="article-excerpt">
+                            A deep dive into the cryptographic techniques that protect voter anonymity and prevent tampering.
+                        </p>
+                        <a href="#" class="article-link">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center view-more">
+                <button class="btn btn-outline">
+                    View All Articles
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+<!--create Poll section -->
+    <section id="create" class="section create-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-subtitle">Create Your Poll</h2>
+            <h3 class="section-title">Start a Civic Discussion</h3>
+            <p class="section-description">
+                Craft your own poll and engage the community on important issues
+            </p>
+        </div>
+
+        <div class="card create-poll-card delay-5" data-scroll="fade-in">
+            <div class="create-poll-content">
+                <h3 class="create-poll-title">New Poll Details</h3>
+                <p class="create-poll-subtitle">Fill out the form below to create your poll.</p>
+                
+                <form class="create-poll-form">
+                    <div class="form-group">
+                        <label for="poll-title" class="form-label">Poll Title</label>
+                        <input type="text" id="poll-title" class="form-input" placeholder="What should we ask?">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="poll-description" class="form-label">Description</label>
+                        <textarea id="poll-description" rows="3" class="form-textarea" placeholder="Provide context for your poll question"></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="poll-category" class="form-label">Category</label>
+                            <select id="poll-category" class="form-select">
+                                <option>National Identity</option>
+                                <option>Publicity</option>
+                                <option>Governance</option>
+                                <option>Economy</option>
+                                <option>Development</option>
+                                <option>Freedom</option>
+                                <option>Constitution</option>
+                                <option>Justice</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="poll-duration" class="form-label">Duration</label>
+                            <select id="poll-duration" class="form-select">
+                                <option>1 day</option>
+                                <option>3 days</option>
+                                <option>1 week</option>
+                                <option>2 weeks</option>
+                                <option>1 month</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Options</label>
+                        <div class="options-list">
+                            <div class="option-item">
+                                <input type="text" class="option-input" placeholder="Option 1">
+                                <button type="button" class="option-remove">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="option-item">
+                                <input type="text" class="option-input" placeholder="Option 2">
+                                <button type="button" class="option-remove">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="option-item">
+                                <input type="text" class="option-input" placeholder="Option 3">
+                                <button type="button" class="option-remove">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-sm">
+                                <i class="fas fa-plus"></i> Add Option
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-check">
+                        <input id="comments" name="comments" type="checkbox" class="check-input">
+                        <div class="check-content">
+                            <label for="comments" class="check-label">Allow comments</label>
+                            <p class="check-description">Participants can discuss this poll</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-check">
+                        <input id="anonymous" name="anonymous" type="checkbox" class="check-input">
+                        <div class="check-content">
+                            <label for="anonymous" class="check-label">Anonymous voting</label>
+                            <p class="check-description">Participants' votes will be private</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline">
+                            Cancel
+                        </button>
+                        <button type="submit" class="btn btn-primary">
+                            Submit Poll
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+         <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Informed</h2>
+                <p class="newsletter-description">
+                    Subscribe to our newsletter for updates on new polls, results, and civic engagement opportunities.
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" class="newsletter-input">
+                    <button type="submit" class="btn btn-light">
+                        Subscribe
+                    </button>
+                </form>
+                <p class="newsletter-note">
+                    We respect your privacy. Unsubscribe at any time.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Tallytrack Africa</h3>
+                    <p class="footer-text">
+                        Empowering citizens through transparent, secure, and impactful public polling.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Home</a></li>
+                        <li><a href="#vote" class="footer-link">Vote</a></li>
+                        <li><a href="#create" class="footer-link">Create Poll</a></li>
+                        <li><a href="#dashboard" class="footer-link">Results</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#constitution" class="footer-link">Constitutional Polls</a></li>
+                        <li><a href="#justice" class="footer-link">Justice Corner</a></li>
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Guidelines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <p class="footer-contact">
+                        <i class="ri-mail-fill"></i><span >support@tallytrackafrica.co.ke
+                        </span> 
+                        </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2025 Tallytrack Africa. All rights reserved.
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="../private/admin-dashboard.html" class="footer-link-bottom">Admin Dashboard</a>
+                    <a href="#" class="footer-link-bottom">Privacy Policy</a>
+                    <a href="#" class="footer-link-bottom">Terms of Service</a>
+                    <a href="#" class="footer-link-bottom">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <button class="Fab">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

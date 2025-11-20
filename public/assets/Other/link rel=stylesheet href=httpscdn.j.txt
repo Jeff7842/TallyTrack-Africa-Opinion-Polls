@@ -1,0 +1,108 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+<div style="max-width: 700px; margin: auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); font-family: Arial, sans-serif;">
+  <!-- Header -->
+  <div style="width: 100%;">
+    <img style="width: 100%; display: block;" src="https://tallytrackafrica.co.ke/Assets/img/Email/email_application_header.png" alt="Application Received">
+  </div>
+
+  <!-- Content -->
+  <div style="padding: 30px; line-height: 1.6; color: #333;">
+    <h2 style="color: #c9a635; margin-bottom: 20px;">Hello {{firstName}},</h2>
+
+    <p style="margin: 0 0 15px 0;">
+      Thank you for submitting your application to <strong>TallyTrack Africa</strong>. 
+      We’ve successfully received your details and your application will be <strong>processed within 24 hours</strong>.
+    </p>
+
+    <p style="margin: 0 0 15px 0;">Please ensure the information provided below is correct:</p>
+
+    <!-- Applicant Info -->
+    <div style="background: #f9f9f9; border-left: 4px solid #c9a635; padding: 12px 16px; margin: 15px 0;">
+      <p><strong>Name:</strong> {{firstName}} {{lastName}}</p>
+      <p><strong>Email:</strong> {{email}}</p>
+      <p><strong>Phone:</strong> {{phone}}</p>
+      <p><strong>Nation:</strong> {{country}}</p>
+      <p><strong>County:</strong> {{county}}</p>
+      <p><strong>Town/City:</strong> {{town}}</p>
+      <p><strong>Category:</strong> {{category}}</p>
+      <p><strong>Description:</strong></p> <p>{{description}}</p>
+    </div>
+
+    <p style="margin: 0 0 15px 0;">
+      By proceeding, please make sure you’ve read and accepted our 
+      <a href="https://tallytrackafrica.co.ke/terms" style="color: #c9a635; text-decoration: none;">Terms & Conditions</a> 
+      and explored the 
+      <a href="https://tallytrackafrica.co.ke/nominees-corner" style="color: #c9a635; text-decoration: none;">Nominee’s Corner</a>.
+    </p>
+
+    <p style="margin: 0 0 15px 0;">
+      Meanwhile, don’t forget to <strong>vote for other outstanding nominees</strong> and keep supporting excellence across Africa!
+    </p>
+
+    <p style="margin: 0 0 15px 0;">
+      If you notice any issue with your application details, please email us directly at 
+      <a href="mailto:application@tallytrackafrica.co.ke" style="color: #c9a635; text-decoration: none;">application@tallytrackafrica.co.ke</a>. 
+      For all other inquiries, contact us at 
+      <a href="mailto:support@tallytrackafrica.co.ke" style="color: #c9a635; text-decoration: none;">support@tallytrackafrica.co.ke</a>.
+    </p>
+
+    <!-- Signature -->
+    <div style="margin-top: 25px; font-size: 14px; color: #444;">
+      Warm regards,<br>
+      <strong style="color: #c9a635;">TallyTrack Africa Team</strong>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <!-- Footer -->
+<div style="width: 100%; background: #fafafa; padding: 0px 0px 20px 0px; text-align: center; margin-top:-10px;">
+  <a href="https://tallytrackafrica.co.ke" target="_blank">
+    <img src="https://tallytrackafrica.co.ke/Assets/img/Email/email_aplication_footer.png" alt="TallyTrack Africa" style="width:100%; display: inline-block; margin-bottom: 15px;">
+  </a>
+  <!-- Social Icons -->
+      <ul class="social-footer" style="">
+    <li>
+      <a href="https://instagram.com/tallytrackafrica" target="_blank" style="color:#d4af37; font-size:12px; text-decoration:none;">
+        <i class="ti ti-brand-instagram"></i>
+      </a>
+    </li>
+    <li>
+      <a href="https://tiktok.com/@tallytrackafrica" target="_blank" style="color:#d4af37; font-size:12px; text-decoration:none;">
+        <i class="ti ti-brand-tiktok"></i>
+      </a>
+    </li>
+    <li>
+      <a href="https://facebook.com/tallytrackafrica" target="_blank" style="color:#d4af37; font-size:12px; text-decoration:none;">
+        <i class="ti ti-brand-facebook"></i>
+      </a>
+    </li>
+    <li>
+      <a href="https://tallytrackafrica.co.ke" target="_blank" style="color:#d4af37; font-size:12px; text-decoration:none;">
+        <i class="ti ti-world"></i>
+      </a>
+    </li>
+  </ul>
+  <style>
+    .social-footer{
+      list-style: none; 
+      padding: 0; 
+      margin: -53px 534px 0 0; 
+      display:flex; 
+      justify-content: center; 
+      gap: 14px; 
+      top:40px; 
+      postion:fixed;
+    }
+@media only screen and (max-width:480px) {
+  .social-footer {
+    margin-top:-39.3px;
+    gap: 6px !important;
+    margin-left:34px;
+  }
+  .social-footer li a {
+    font-size: 5px !important; /* make icons slightly larger on mobile */
+  }
+}
+</style>
+</div>
+</div>

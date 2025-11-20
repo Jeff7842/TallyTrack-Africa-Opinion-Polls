@@ -1,0 +1,30 @@
+Give me at least 6 sections,one having a story,another with journey,then give me also areas to place images on the right and left
+
+
+make the drop down be in the green color,then make the words visible in the drop down,make the countries a drop down and give me an api for all contries without having to write them down,then make the first part of the phone number to have a drop down for country codes also give me an API for that,Make the country and the country code to be in sync such that in that I choose 254 the system will automaticaly chose kenya as the country.Then make a custom error message that will appear below or above the input with the error,make it modern and stylish.Then make the FAQs have a grid of 2 sides,each with 5 or 3 each with 4 FAQs
+
+Using the indext.tml file,design a replica of the fucntionality page but now with the Award website style or main.css.MAke it functional then remove all the side links and let there remain with the overview/dahsboard but without the graphs.The dashboard will now have the most popular vote,the most recent,and all votes.These sections will each have a scroll from right to left just like the home page but the all votes will have ten cards arranges in three columns and 5 rows having a total of 15 cards but at the end of the all votes section there is a button to view more votes.On the side bar,we will have all the categories listed in the word but now in short i.e Philanthropist
+
+Brand Ambassador
+
+Blogger
+
+Content Creator
+
+Entrepreneur
+
+Youth Leader
+
+Innovator
+
+Comedian
+
+Community Champion
+
+Influencer
+
+DJ
+
+Podcast
+
+Facebook Pages....every actegory page will have the title with the words "of the year added" then it will have a little description of about 70 char.It will have a drop down filter for male and female,then a drop down for arrangemnt i.e most recent,heighest to lowest vote, trending and all,then a search bar on the top. Add anything important,then code should not have less than 5500 lines of code of js,css and html.The dashboard will only have three statistics cards of no of votes,no of nominees,and no of categories each having icons on the left and the digits on the right then which all this can act as links to the all votes page.
